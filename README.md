@@ -1,1 +1,58 @@
-# earshelf-tapestry-web
+# EarShelf & Tapestry marketing sites
+
+Version-controlled source for the two Cloudflare Pages marketing sites:
+
+| Folder | Live site | App it links to |
+|---|---|---|
+| `earshelf/` | https://earshelfweb.pages.dev | https://earshelf.pages.dev |
+| `tapestry/` | https://thetapestry.pages.dev | https://tapestry-29h.pages.dev |
+
+Each site is three self-contained HTML files (`index.html`, `privacy/index.html`,
+`terms/index.html`) with inline CSS/JS — no build step. The baseline commit is a
+byte-for-byte mirror of the live sites as of 2026-12-17, before any copy edits.
+
+## App links
+
+Each homepage has a `LINKS` constant near the end of `index.html`
+(`const LINKS={ios:'',android:'',web:''}`). Setting `web` to the app URL wires
+every "Open web app" / "Use it on the web" CTA. Fill `ios`/`android` when the
+phone apps ship; empty values keep their "Soon" labels.
+
+## Deployment: hooking GitHub back to Cloudflare
+
+The Pages projects (`earshelfweb`, `thetapestry`) are currently **direct-upload**
+projects with no Git source. Cloudflare does not let you convert a direct-upload
+project into a Git-integrated one in place, so there are two routes:
+
+### Route A (recommended): GitHub Actions → wrangler deploy to the existing projects
+
+Keeps the current `earshelfweb.pages.dev` / `thetapestry.pages.dev` subdomains.
+`.github/workflows/deploy.yml` in this repo does this, but it is
+**manual-trigger only** (`workflow_dispatch`) — nothing deploys automatically.
+
+One-time setup by Abayomi:
+
+1. Cloudflare dashboard → My Profile → API Tokens → Create Token →
+   "Edit Cloudflare Workers" template (or a custom token with
+   Account → Cloudflare Pages → Edit), scoped to the account.
+2. GitHub repo → Settings → Secrets and variables → Actions → add:
+   - `CLOUDFLARE_API_TOKEN` — the token from step 1
+   - `CLOUDFLARE_ACCOUNT_ID` — from the Cloudflare dashboard sidebar
+3. To deploy: GitHub repo → Actions → "Deploy marketing sites" → Run workflow →
+   choose earshelf, tapestry, or both.
+
+After that works, the workflow can be switched to deploy on push to `main`
+(change the trigger) whenever Abayomi is ready.
+
+### Route B: new Git-integrated Pages projects
+
+Create new Pages projects connected to this repo (root directory `earshelf/` or
+`tapestry/`, no build command). Downside: new `*.pages.dev` subdomains — the
+current ones can't be transferred — so this only makes sense with custom
+domains attached. Not recommended while the current subdomains are in use.
+
+## Editing rules
+
+Design is settled: copy edits are text-only unless Abayomi says otherwise.
+Keep changes on branches and merge via PR so every wording change is reviewable
+before it deploys.
