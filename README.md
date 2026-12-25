@@ -1,11 +1,11 @@
-# EarShelf & Tapestry marketing sites
+# Finishora & WellsGem marketing sites
 
 Version-controlled source for the two Cloudflare Pages marketing sites:
 
 | Folder | Live site | App it links to |
 |---|---|---|
-| `earshelf/` | https://earshelfweb.pages.dev | https://earshelf.pages.dev |
-| `tapestry/` | https://thetapestry.pages.dev | https://tapestry-29h.pages.dev |
+| `earshelf/` | https://finishora.app (earshelfweb.pages.dev) | https://app.finishora.app |
+| `tapestry/` | https://wellgems.app (thetapestry.pages.dev) | https://app.wellgems.app |
 
 Each site is three self-contained HTML files (`index.html`, `privacy/index.html`,
 `terms/index.html`) with inline CSS/JS — no build step. The baseline commit is a
