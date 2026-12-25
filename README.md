@@ -4,8 +4,18 @@ Version-controlled source for the two Cloudflare Pages marketing sites:
 
 | Folder | Live site | App it links to |
 |---|---|---|
-| `earshelf/` | https://finishora.app (earshelfweb.pages.dev) | https://app.finishora.app |
-| `tapestry/` | https://wellgems.app (thetapestry.pages.dev) | https://app.wellgems.app |
+| `earshelf/` | https://web.finishora.app (earshelfweb.pages.dev) | https://finishora.app |
+| `tapestry/` | https://web.wellgems.app (thetapestry.pages.dev) | https://wellgems.app |
+
+## Domain layout
+
+- Apex `finishora.app` / `wellgems.app` = the apps. The marketing CTAs
+  (`LINKS.web`) link there, and the favicon/brand/OG image assets are served
+  from the apex app origin.
+- `web.finishora.app` / `web.wellgems.app` = these marketing sites. Canonical
+  and `og:url` point at the `web.` subdomain.
+- `www.finishora.app` / `www.wellgems.app` redirect to the apex (app) domain.
+  That redirect lives in Cloudflare/DNS, not in this repo.
 
 Each site is three self-contained HTML files (`index.html`, `privacy/index.html`,
 `terms/index.html`) with inline CSS/JS — no build step. The baseline commit is a

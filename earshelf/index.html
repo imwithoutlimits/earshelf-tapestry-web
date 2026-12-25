@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Finishora: finish and remember what you save — a private reading room that listens</title>
 <meta name="description" content="Import anything you need to read, and listen to it. PDFs, EPUBs and web articles read aloud in a natural voice. Finishora for iPhone, Android and the web.">
-<link rel="canonical" href="https://finishora.app/">
+<link rel="canonical" href="https://web.finishora.app/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://finishora.app/">
+<meta property="og:url" content="https://web.finishora.app/">
 <meta property="og:title" content="Finishora">
 <meta property="og:description" content="Finish what you save. Import anything you need to read, and listen to it.">
-<meta property="og:image" content="https://app.finishora.app/finishora-og.png">
+<meta property="og:image" content="https://finishora.app/finishora-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Finishora">
 <meta name="twitter:description" content="Finish what you save. Import anything you need to read, and listen to it.">
-<meta name="twitter:image" content="https://app.finishora.app/finishora-og.png">
+<meta name="twitter:image" content="https://finishora.app/finishora-og.png">
 <meta name="theme-color" content="#071247">
-<link rel="icon" href="https://app.finishora.app/icons/icon-192.png" type="image/png">
+<link rel="icon" href="https://finishora.app/icons/icon-192.png" type="image/png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
 <style>
 :root{--bg:#071247;--surf:#0c1c63;--ink:#f3eee8;--mut:#aab4de;--line:#1d3392;--acc:#f7bb1c;--fg:#071247;--tx:#f7bb1c;--mul:#0a37b6;--f:'Inter',system-ui,sans-serif;--s:'Literata',Georgia,serif;--d:'Barlow Condensed','Arial Narrow',var(--f);--g:16px;--r:28px;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -105,7 +105,7 @@ footer{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;c
  <div class="lamp" aria-hidden="true"></div>
  <div class="shelf" aria-hidden="true"><div class="row b" id="rb"></div><div class="row f" id="rf"></div><div class="rail2"></div></div>
  <div class="hp" aria-hidden="true"><u></u><u></u><svg viewBox="28 72 456 354"><use href="#art"/></svg></div>
- <nav class="hnav"><a class="brand" href="#top" aria-label="Finishora home"><img src="https://app.finishora.app/icons/icon-192.png" alt="" aria-hidden="true" style="width:32px;height:32px;border-radius:22%">Finishora</a><a class="btn gold" data-store="web" href="#get">Open web app</a></nav>
+ <nav class="hnav"><a class="brand" href="#top" aria-label="Finishora home"><img src="https://finishora.app/icons/icon-192.png" alt="" aria-hidden="true" style="width:32px;height:32px;border-radius:22%">Finishora</a><a class="btn gold" data-store="web" href="#get">Open web app</a></nav>
  <div class="hbody"><div class="kick">Your reading, out loud</div><h1>Read anything. <em>Hear it back.</em></h1><p class="lead">Import anything you need to read, and listen to it. PDFs, EPUBs and web articles, read in a natural voice.</p><div class="hcta"><a class="btn gold" data-store="web" href="#get">Use it on the web</a><a class="btn" href="#get">Get the app</a></div></div>
  <a class="cont" href="#see">Hear it<i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f7bb1c" stroke-width="2.2" stroke-linecap="round"><path d="M5 10v4M9 6v12M13 9v6M17 4v16M21 10v4"/></svg></i></a>
  <div class="cap"><small>01</small><b>Import</b>Add a PDF, an EPUB or a web page.</div>
@@ -162,7 +162,7 @@ footer{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;c
 <div id="toast" role="status"></div>
 <script>
 // Your three links. Paste the live web app address in `web`. An empty phone-store link keeps its "Soon" label.
-const LINKS={ios:'',android:'',web:'https://app.finishora.app'};
+const LINKS={ios:'',android:'',web:'https://finishora.app'};
 const $=s=>document.querySelector(s),toast=$('#toast');let tt;
 const say=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2400)};
 document.querySelectorAll('[data-store]').forEach(a=>{const k=a.dataset.store,u=LINKS[k];if(u){a.href=u;a.target='_blank';a.rel='noopener';a.querySelector('.soon')?.remove()}else a.addEventListener('click',e=>{e.preventDefault();if(k==='web')say('Add your web app address to LINKS.web in index.html.');else say('Coming to the stores soon. Use the web app for now.')})});
