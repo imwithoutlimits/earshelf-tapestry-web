@@ -1,4 +1,4 @@
-# Finishora & WellsGem marketing sites
+# Finishora & WellGems marketing sites
 
 Version-controlled source for the two Cloudflare Pages marketing sites:
 
