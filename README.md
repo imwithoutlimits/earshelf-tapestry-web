@@ -66,3 +66,26 @@ domains attached. Not recommended while the current subdomains are in use.
 Design is settled: copy edits are text-only unless Abayomi says otherwise.
 Keep changes on branches and merge via PR so every wording change is reviewable
 before it deploys.
+
+
+## WellGems blog
+
+The WellGems marketing site is served from `tapestry/` at
+`https://web.wellgems.app`. Its live app remains
+`https://wellgems.app`; do not swap these domains.
+
+- Blog index: `tapestry/blog/index.html`
+- Static article pages: `tapestry/blog/<slug>/index.html`
+- Markdown source articles: `content/wellgems-blog/`
+- Blog styles: `tapestry/blog/blog.css`
+- Sitemap: `tapestry/sitemap.xml`
+
+All eight supplied articles are included. Blog pages are static HTML with
+canonical URLs on `web.wellgems.app`, BlogPosting and FAQPage structured data,
+responsive tables, in-article contents links, related articles, and app CTAs
+that point to `wellgems.app`. The uploaded article briefs referenced app
+screenshots, but no screenshot files were supplied; those broken image
+placeholders were omitted rather than publishing fake or missing images.
+
+The marketing footer links to `/blog/`. Keep the blog URLs in the sitemap
+when adding or removing articles.
