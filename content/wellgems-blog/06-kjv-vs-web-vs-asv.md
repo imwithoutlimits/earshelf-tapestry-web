@@ -1,3 +1,91 @@
+# Block 1: Technical SEO & Indexing Metadata
+
+```json
+{
+  "slug": "kjv-vs-web-vs-asv",
+  "meta_title": "KJV vs WEB vs ASV: Which Bible Translation to Read?",
+  "meta_description": "KJV vs WEB vs ASV compared: history, side-by-side verses, changed word meanings, source texts and a simple test to choose the right translation for you.",
+  "primary_keyword": "KJV vs WEB vs ASV",
+  "secondary_keywords": [
+    "World English Bible vs KJV",
+    "American Standard Version",
+    "best public domain Bible translation",
+    "easiest Bible translation to read"
+  ],
+  "schema_json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "KJV vs WEB vs ASV: Which Bible Translation to Read?",
+        "description": "KJV vs WEB vs ASV compared: history, side-by-side verses, changed word meanings, source texts and a simple test to choose the right translation for you.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "WellGems",
+          "url": "https://wellgems.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WellGems"
+        },
+        "mainEntityOfPage": "https://web.wellgems.app/blog/kjv-vs-web-vs-asv/",
+        "keywords": "KJV vs WEB vs ASV, World English Bible vs KJV, American Standard Version, best public domain Bible translation, easiest Bible translation to read"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the WEB a good Bible translation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a readable, fairly literal revision of the 1901 ASV in the public domain. Many readers find it good for reading and listening. Compare it with another version for close study."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between the KJV and ASV?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ASV of 1901 came from a revision of the King James tradition. It updates some wording, follows a different Greek text in places, and uses \"Jehovah\" for God's name."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which is easiest to read, KJV, ASV, or WEB?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most modern readers will find the WEB easiest because it uses current verb forms and everyday vocabulary. The KJV and ASV use older English."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I memorize from one translation and study with another?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Keep one wording for memory so it stays stable, and use a second translation to check meaning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the KJV, ASV, and WEB free to read?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All three are widely available free of charge. The ASV and WEB are public domain in the United States. The KJV has Crown rights in the United Kingdom. Pick One and Begin You don't have to settle every translation question before reading. Choose one, open John 1, and keep going for a week. Compare them on WellGems → Start with the free plan, listen to a chapter, and notice which wording stays with you."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "visual_assets": []
+}
+```
+
+# Block 2: Full Blog Post
+
 # KJV vs WEB vs ASV: Which Bible Translation Should You Read?
 
 You compare one verse in three Bibles and get three slightly different sentences. Which one is right, and which one should you live with every day?
