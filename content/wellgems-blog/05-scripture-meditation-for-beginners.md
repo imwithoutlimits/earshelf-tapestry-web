@@ -1,3 +1,91 @@
+# Block 1: Technical SEO & Indexing Metadata
+
+```json
+{
+  "slug": "scripture-meditation-for-beginners",
+  "meta_title": "Scripture Meditation for Beginners: A 10-Minute Method",
+  "meta_description": "Scripture meditation for beginners made simple: choose a short passage, follow a 10-minute method, see a Psalm 23 example and try a seven-day starter plan.",
+  "primary_keyword": "Scripture meditation for beginners",
+  "secondary_keywords": [
+    "how to meditate on Scripture",
+    "biblical meditation",
+    "lectio divina for beginners",
+    "how to meditate on the Bible"
+  ],
+  "schema_json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Scripture Meditation for Beginners: A 10-Minute Method",
+        "description": "Scripture meditation for beginners made simple: choose a short passage, follow a 10-minute method, see a Psalm 23 example and try a seven-day starter plan.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "WellGems",
+          "url": "https://wellgems.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WellGems"
+        },
+        "mainEntityOfPage": "https://web.wellgems.app/blog/scripture-meditation-for-beginners/",
+        "keywords": "Scripture meditation for beginners, how to meditate on Scripture, biblical meditation, lectio divina for beginners, how to meditate on the Bible"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I start meditating on Scripture as a beginner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose three to six verses. Read them slowly more than once, ask what they show about God and people, pick one phrase, and answer in prayer. Ten minutes is plenty."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Bible study and meditation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Study asks what a passage meant and how it works. Meditation stays with a small part of it prayerfully and asks how to respond. Each strengthens the other."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long should Scripture meditation take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ten minutes is a comfortable start. Five is fine on busy days. Consistency and attention matter more than length."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Christian meditation the same as other meditation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The aims differ. Christian meditation focuses attention on God and his word, not on emptying the mind. Ask your church leaders if you have questions about specific practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Bible passage is best for beginners?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Psalm 23, Psalm 1, and John 15:1–8 are good places to begin. They're rich in images and short enough to revisit. Take Four Verses and Ten Minutes Don't wait to feel ready. Open Psalm 23, read the first four verses twice, and write down one phrase. Open WellGems and pick your passage → Reading, Wells, and bookmarks are free. Come back to the same words tomorrow and see what you notice."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "visual_assets": []
+}
+```
+
+# Block 2: Full Blog Post
+
 # Scripture Meditation for Beginners: A Simple Way to Slow Down
 
 You read a chapter, closed the book, and couldn't say what it was about. Your eyes moved. Nothing landed.
