@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://web.finishora.app/</loc></url>
-  <url><loc>https://web.finishora.app/privacy/</loc></url>
-  <url><loc>https://web.finishora.app/terms/</loc></url>
+  <url><loc>https://web.finishora.app/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/privacy/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/terms/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/listen-to-pdfs/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/listening-vs-reading/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/finish-what-you-save/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/turn-pdfs-into-audiobooks/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/ai-document-summaries/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/flashcards-from-reading/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/spaced-repetition-for-busy-people/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/ask-your-documents-questions/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/search-your-library-by-meaning/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/research-with-ai-workstation/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/20-minute-reading-routine/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/build-a-listening-queue/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/ocr-scanned-pdfs/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/finish-the-books-you-start/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://web.finishora.app/blog/information-overload-pipeline/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
