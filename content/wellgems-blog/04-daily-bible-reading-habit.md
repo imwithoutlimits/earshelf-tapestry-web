@@ -1,3 +1,91 @@
+# Block 1: Technical SEO & Indexing Metadata
+
+```json
+{
+  "slug": "daily-bible-reading-habit",
+  "meta_title": "How to Build a Daily Bible Reading Habit That Lasts",
+  "meta_description": "Learn how to build a daily Bible reading habit with a simple trigger, a tiny minimum and a recovery rule, plus a 30-day start plan and fixes for missed days.",
+  "primary_keyword": "how to build a daily Bible reading habit",
+  "secondary_keywords": [
+    "Bible reading plan for beginners",
+    "how to read the Bible consistently",
+    "quiet time habit",
+    "fell behind on Bible reading plan"
+  ],
+  "schema_json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "How to Build a Daily Bible Reading Habit That Lasts",
+        "description": "Learn how to build a daily Bible reading habit with a simple trigger, a tiny minimum and a recovery rule, plus a 30-day start plan and fixes for missed days.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "WellGems",
+          "url": "https://wellgems.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WellGems"
+        },
+        "mainEntityOfPage": "https://web.wellgems.app/blog/daily-bible-reading-habit/",
+        "keywords": "how to build a daily Bible reading habit, Bible reading plan for beginners, how to read the Bible consistently, quiet time habit, fell behind on Bible reading plan"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much Bible should I read each day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Read as much as you can do consistently with attention. A paragraph or a short psalm is a good minimum. Add more on days when you have time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best time of day to read the Bible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The best time is one you can attach to something you already do. Morning works for many people, but lunch, a commute, or bedtime can serve just as well."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to make Bible reading a habit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It varies. One habit study found an average of 66 days for daily behaviors, with a range of 18 to 254 days. It did not study Bible reading specifically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if I fall behind on a reading plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carry on from today's portion, or drop the dates and continue from your bookmark. You can return to skipped passages later."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does listening count as daily Bible reading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Listening is a real way to take in Scripture. Pause to retell what you heard, and open the text when a passage is hard to follow. Start With One Sentence Write it now: \"When , I will read .\" Fill the first blank with something that happens every day and the second with something small. Open WellGems and set your bookmark → Reading, Wells, bookmarks, and your quiettime streak are free. Then come back tomorrow."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "visual_assets": []
+}
+```
+
+# Block 2: Full Blog Post
+
 # How to Build a Daily Bible Reading Habit That Survives Real Life
 
 You started in January with a reading plan and good intentions. By the second week of February you were nine days behind, and catching up felt worse than quitting.
