@@ -1,3 +1,91 @@
+# Block 1: Technical SEO & Indexing Metadata
+
+```json
+{
+  "slug": "bible-verses-for-sleepless-nights",
+  "meta_title": "Bible Verses for Sleepless Nights and a Calm Routine",
+  "meta_description": "Bible verses for sleepless nights, grouped by what keeps you awake, with a quiet night routine, listening tips, sleep habits and when to see a doctor.",
+  "primary_keyword": "Bible verses for sleepless nights",
+  "secondary_keywords": [
+    "Bible verses for sleep",
+    "psalm to read before sleeping",
+    "what to pray when you can't sleep",
+    "Scripture for insomnia"
+  ],
+  "schema_json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Bible Verses for Sleepless Nights and a Calm Routine",
+        "description": "Bible verses for sleepless nights, grouped by what keeps you awake, with a quiet night routine, listening tips, sleep habits and when to see a doctor.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "WellGems",
+          "url": "https://wellgems.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WellGems"
+        },
+        "mainEntityOfPage": "https://web.wellgems.app/blog/bible-verses-for-sleepless-nights/",
+        "keywords": "Bible verses for sleepless nights, Bible verses for sleep, psalm to read before sleeping, what to pray when you can't sleep, Scripture for insomnia"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a good Bible verse when you can't sleep?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Psalm 4:8 is a natural choice because it speaks directly of lying down in peace and safety. Psalm 121:4 and Matthew 11:28 are also short and calming."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What psalm should I read before sleeping?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Psalm 4, Psalm 23, Psalm 91, and Psalm 121 are frequently chosen. Pick one and repeat it on several nights so it becomes familiar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it okay to fall asleep listening to the Bible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, if it helps you rest. Keep the volume low and the passage short, and switch it off if it keeps you awake."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the Bible promise that believers will sleep well?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Verses such as Proverbs 3:24 describe the peace that comes with wisdom and trust. They are not a promise that no faithful person will ever have a sleepless night."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When is sleeplessness a medical problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "See a doctor if trouble sleeping happens often, affects your days, or comes with gasping, persistent low mood, or anxiety. One Verse for Tonight Choose your line now, while you're awake. Say it three times. Leave the rest of the list for another day. Make a night Well on WellGems → Reading, Wells, and bookmarks are free. Rest well."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "visual_assets": []
+}
+```
+
+# Block 2: Full Blog Post
+
 # Bible Verses for Sleepless Nights: What to Read When You Can't Sleep
 
 It's 2:14 a.m. You've done the math on how much sleep you can still get, and now you're more awake than before.
