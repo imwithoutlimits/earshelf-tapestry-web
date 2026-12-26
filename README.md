@@ -17,9 +17,7 @@ Version-controlled source for the two Cloudflare Pages marketing sites:
 - `www.finishora.app` / `www.wellgems.app` redirect to the apex (app) domain.
   That redirect lives in Cloudflare/DNS, not in this repo.
 
-Each site is three self-contained HTML files (`index.html`, `privacy/index.html`,
-`terms/index.html`) with inline CSS/JS — no build step. The baseline commit is a
-byte-for-byte mirror of the live sites as of 2026-12-17, before any copy edits.
+Each marketing site keeps its original self-contained homepage and legal pages. Finishora's static blog now lives under `earshelf/blog/`: the index is `/blog/`, each article is a directory with an `index.html`, shared styles live in `blog.css`, and editable Markdown source files live in `blog/content/`. Blog HTML is pre-rendered for crawlers and does not require client-side JavaScript or a build step. The baseline commit is a byte-for-byte mirror of the live sites as of 2026-12-17, before any copy edits.
 
 ## App links
 
