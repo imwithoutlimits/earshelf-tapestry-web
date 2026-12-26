@@ -1,3 +1,91 @@
+# Block 1: Technical SEO & Indexing Metadata
+
+```json
+{
+  "slug": "bible-verses-for-anxiety",
+  "meta_title": "Bible Verses for Anxiety: How to Read and Sit With Them",
+  "meta_description": "Find Bible verses for anxiety by type of worry, with context, a simple four-step reading routine, listening tips and clear signs it is time to get more help.",
+  "primary_keyword": "Bible verses for anxiety",
+  "secondary_keywords": [
+    "scriptures for worry",
+    "Bible verses for fear",
+    "what the Bible says about anxiety",
+    "calming Bible verses"
+  ],
+  "schema_json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Bible Verses for Anxiety: How to Read and Sit With Them",
+        "description": "Find Bible verses for anxiety by type of worry, with context, a simple four-step reading routine, listening tips and clear signs it is time to get more help.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "WellGems",
+          "url": "https://wellgems.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "WellGems"
+        },
+        "mainEntityOfPage": "https://web.wellgems.app/blog/bible-verses-for-anxiety/",
+        "keywords": "Bible verses for anxiety, scriptures for worry, Bible verses for fear, what the Bible says about anxiety, calming Bible verses"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best Bible verse for anxiety?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There isn't one for everyone. Many people start with Philippians 4:6–7 or 1 Peter 5:7. Choose the passage that speaks to your actual worry, and read the verses around it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Bible verse helps with anxiety at night?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Psalm 56:3 is short enough to repeat in the dark. Psalm 23 and John 14:27 are also gentle choices. Listening can help if you don't want a bright screen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it a sin to feel anxious?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Christians hold different views on how to read commands about worry. Feeling fear is a common human experience, and the Psalms voice it openly. A trusted pastor can talk it through, and a clinician can help if it persists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can reading the Bible replace therapy for anxiety?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Scripture can be a real comfort, but an anxiety disorder calls for professional assessment. You can keep reading and praying while you get care."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I help an anxious friend with Scripture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Listen first. Then ask if a verse would be welcome. Share one, stay with them, and gently encourage professional help if the worry is disrupting their life. One Passage for Today You don't have to work through this whole page. Choose one passage, read it slowly, and tell someone if the weight stays heavy. Find your passage on WellGems → Reading, Wells, and bookmarks are free."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "visual_assets": []
+}
+```
+
+# Block 2: Full Blog Post
+
 # Bible Verses for Anxiety: What to Read and How to Sit With Them
 
 It's late, your mind won't stop, and a list of 100 verses is the last thing you need. You need one or two, and a way to stay with them.
