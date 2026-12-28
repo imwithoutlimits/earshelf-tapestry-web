@@ -111,3 +111,10 @@ footer a:hover{color:var(--acc)}
   .blog-footer{padding:0 20px}
 }
 @media(max-width:560px){.site-menu-btn{width:42px;height:42px}}
+
+/* From the blog footer (preview 2026-12-28) */
+.footer-blog{flex:1 1 100%;border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
+.footer-blog strong{display:block;color:var(--acc);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.footer-blog ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px}
+.footer-blog li{margin:0}.footer-blog a{color:var(--mut);text-decoration:none;line-height:1.45}
+.footer-blog a:hover{color:var(--acc)}
