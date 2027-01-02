@@ -13,8 +13,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Complutensian_Polyglot_Bible%2C_open_face.jpg/1920px-Complutensian_Polyglot_Bible%2C_open_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Complutensian_Polyglot_Bible,_open_face.jpg",
         "license_type": "Public domain",
-        "photographer": "Juan de Brocar Antonio de Nebrija Hern\u00e1n N\u00fa\u00f1ez de Toledo Alfonso de Zamora",
-        "attribution_text": "Juan de Brocar Antonio de Nebrija Hern\u00e1n N\u00fa\u00f1ez de Toledo Alfonso de Zamora, Public domain, via Wikimedia Commons",
+        "photographer": "Juan de Brocar Antonio de Nebrija Hernán Núñez de Toledo Alfonso de Zamora",
+        "attribution_text": "Juan de Brocar Antonio de Nebrija Hernán Núñez de Toledo Alfonso de Zamora, Public domain, via Wikimedia Commons",
         "alt_text": "Complutensian Polyglot Bible, open face",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
@@ -33,7 +33,7 @@
         "license_type": "Public domain",
         "photographer": "Didier Descouens",
         "attribution_text": "Didier Descouens, Public domain, via Wikimedia Commons",
-        "alt_text": "(Toulouse) La Lecture de la bible   Th\u00e9odule Ribot   Bordeaux, mus\u00e9e des beaux arts",
+        "alt_text": "(Toulouse) La Lecture de la bible   Théodule Ribot   Bordeaux, musée des beaux arts",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
         "sha256": "32f04822911344c4de1ab42b0484c0228204b121db7af9583d80da79342d56f5",
@@ -49,9 +49,9 @@
         "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
         "license_type": "CC BY-SA 4.0",
-        "photographer": "Albrecht D\u00fcrer",
-        "attribution_text": "Albrecht D\u00fcrer, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "Albrecht D\u00fcrer   Betende H\u00e4nde, 1508",
+        "photographer": "Albrecht Dürer",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
         "caption_text": "Small, repeated practice is where change happens.",
         "target_app_url": "https://wellgems.app",
         "sha256": "9390a69d3115fc11c008f10b856d0f0447fc1843de646efb50b25de38471aa50",
@@ -147,7 +147,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "Br\u00fcgge (B), St. Salvator Kathedrale   2018   8559",
+        "alt_text": "Brügge (B), St. Salvator Kathedrale   2018   8559",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "52e54527fa9342c46edd40ecfd205262fb5f3e8bc37d6d4da7573a4439799491",
@@ -247,9 +247,9 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg/1920px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands,_1508_-_Google_Art_Project.jpg",
         "license_type": "Public domain",
-        "photographer": "Albrecht D\u00fcrer",
-        "attribution_text": "Albrecht D\u00fcrer, Public domain, via Wikimedia Commons",
-        "alt_text": "Albrecht D\u00fcrer   Praying Hands, 1508   Google Art Project",
+        "photographer": "Albrecht Dürer",
+        "attribution_text": "Albrecht Dürer, Public domain, via Wikimedia Commons",
+        "alt_text": "Albrecht Dürer   Praying Hands, 1508   Google Art Project",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "b50c8366f168d8c87c02e06d6d0a1b9fd1299795a392d1782eeef67d0c9f24db",
@@ -317,7 +317,7 @@
     "visual_assets": [
       {
         "slot_id": "hero",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__hero.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__hero.jpg",
         "source": "Wikimedia Commons",
@@ -327,7 +327,7 @@
         "license_type": "CC BY-SA 3.0",
         "photographer": "Hans Hillewaert",
         "attribution_text": "Hans Hillewaert, CC BY-SA 3.0, via Wikimedia Commons",
-        "alt_text": "El Perell\u00f3   Old olive tree",
+        "alt_text": "El Perelló   Old olive tree",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "8f7d555defe57366accf1e6b3e8e4b43e2d81c5e349978f08c1f112de75e1cab",
@@ -335,7 +335,7 @@
       },
       {
         "slot_id": "context",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__context.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__context.jpg",
         "source": "Wikimedia Commons",
@@ -345,7 +345,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
         "sha256": "6517c987d248f13b79430dcf2cef55c9079c4410001bea725eca1fd543e5bf36",
@@ -353,7 +353,7 @@
       },
       {
         "slot_id": "practice",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__practice.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__practice.jpg",
         "source": "Wikimedia Commons",
@@ -371,7 +371,7 @@
       },
       {
         "slot_id": "rhythm",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__rhythm.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__rhythm.jpg",
         "source": "Wikimedia Commons",
@@ -537,7 +537,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Heilig Kreuz Kirche, Innenansicht   2019   3022 6",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Innenansicht   2019   3022 6",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "cc7cd74105489549d616d3815b0c86813c638a9a9c32536ebe3194548a63b2f7",
@@ -615,7 +615,7 @@
         "license_type": "CC0",
         "photographer": "Armin Pangerl",
         "attribution_text": "Armin Pangerl, CC0, via Wikimedia Commons",
-        "alt_text": "Istv\u00e1n Bencsik, Betende H\u00e4nde",
+        "alt_text": "István Bencsik, Betende Hände",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "bb3ccf6dd2fa19790b053b828d0fb864341d80e5cc898364565d8d4c39f43f75",
@@ -717,7 +717,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Kirchspiel, St. Jakobus Kirche, Chor und Altar   2022   4184 8",
+        "alt_text": "Dülmen, Kirchspiel, St. Jakobus Kirche, Chor und Altar   2022   4184 8",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "d614341a4398ed90e19269639a20c390045b716ccaf615213b6bc5922ea97dd5",
@@ -795,7 +795,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2018   0773",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2018   0773",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "b023aab250cc308880e8426d6ae94e624736cf7b56d038bfab821a4f5c526ba3",
@@ -873,7 +873,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2018   0596 8",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2018   0596 8",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "9a1c854c1d4ebb48e79e206429fa697b4f1b84a0ca48fa28cf72902d1b608b55",
@@ -985,8 +985,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Forest_Path_%283016052091%29.jpg/1920px-Forest_Path_%283016052091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Forest_Path_(3016052091).jpg",
         "license_type": "CC BY 2.0",
-        "photographer": "Axel Kristinsson from Reykjav\u00edk, Iceland",
-        "attribution_text": "Axel Kristinsson from Reykjav\u00edk, Iceland, CC BY 2.0, via Wikimedia Commons",
+        "photographer": "Axel Kristinsson from Reykjavík, Iceland",
+        "attribution_text": "Axel Kristinsson from Reykjavík, Iceland, CC BY 2.0, via Wikimedia Commons",
         "alt_text": "Forest Path (3016052091)",
         "caption_text": "Small, repeated practice is where change happens.",
         "target_app_url": "https://wellgems.app",
@@ -1029,7 +1029,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2020   6115",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2020   6115",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "37f945f887100f52504afd0b7c74bd2575df6d0e6442059c787912b0d623083b",
@@ -1357,8 +1357,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg/1920px-Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg",
         "license_type": "CC BY 2.0",
-        "photographer": "Mori / Office of the President (\u4e2d\u83ef\u6c11\u570b\u7e3d\u7d71\u5e9c)",
-        "attribution_text": "Mori / Office of the President (\u4e2d\u83ef\u6c11\u570b\u7e3d\u7d71\u5e9c), CC BY 2.0, via Wikimedia Commons",
+        "photographer": "Mori / Office of the President (中華民國總統府)",
+        "attribution_text": "Mori / Office of the President (中華民國總統府), CC BY 2.0, via Wikimedia Commons",
         "alt_text": "Woman with praying hands in member uniform of Tzu Chi 2019 05 12",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
@@ -1478,6 +1478,486 @@
         "target_app_url": "https://wellgems.app",
         "sha256": "62fd7eda71f68f1f3ac0ced2846b98634dc55e7b116c387acdc6d1238d3281d2",
         "bytes": 590130
+      }
+    ]
+  },
+  {
+    "slug": "a-7-day-plan-through-philippians",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "A 7-Day Plan Through Philippians",
+        "filename": "wellgems__a-7-day-plan-through-philippians__hero.jpg",
+        "local_path": "images/wellgems__how-to-memorize-scripture-and-never-forget-it__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:(Toulouse)_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux,_mus%C3%A9e_des_beaux-arts.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg/1920px-%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:(Toulouse)_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux,_mus%C3%A9e_des_beaux-arts.jpg",
+        "license_type": "Public domain",
+        "photographer": "Didier Descouens",
+        "attribution_text": "Didier Descouens, Public domain, via Wikimedia Commons",
+        "alt_text": "(Toulouse) La Lecture de la bible   Théodule Ribot   Bordeaux, musée des beaux arts",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "32f04822911344c4de1ab42b0484c0228204b121db7af9583d80da79342d56f5",
+        "bytes": 2251627
+      }
+    ]
+  },
+  {
+    "slug": "bible-verses-for-strength-on-hard-days",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Bible Verses for Strength on Hard Days",
+        "filename": "wellgems__bible-verses-for-strength-on-hard-days__hero.jpg",
+        "local_path": "images/wellgems__how-to-memorize-scripture-and-never-forget-it__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Albrecht Dürer",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "9390a69d3115fc11c008f10b856d0f0447fc1843de646efb50b25de38471aa50",
+        "bytes": 759235
+      }
+    ]
+  },
+  {
+    "slug": "ecclesiastes-for-burned-out-workers",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Ecclesiastes for Burned-Out Workers",
+        "filename": "wellgems__ecclesiastes-for-burned-out-workers__hero.jpg",
+        "local_path": "images/wellgems__how-to-memorize-scripture-and-never-forget-it__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:7_brennende_Opferlichter.JPG",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/7_brennende_Opferlichter.JPG/1920px-7_brennende_Opferlichter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:7_brennende_Opferlichter.JPG",
+        "license_type": "CC BY-SA 3.0",
+        "photographer": "4028mdk09",
+        "attribution_text": "4028mdk09, CC BY-SA 3.0, via Wikimedia Commons",
+        "alt_text": "7 brennende Opferlichter",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "97afc88141341cfaaeccf8ff712fbe8c8eb277bdde13a3e8fb8fd3d6c5457914",
+        "bytes": 372079
+      }
+    ]
+  },
+  {
+    "slug": "genesis-1-11-without-getting-stuck",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Genesis 1-11 Without Getting Stuck",
+        "filename": "wellgems__genesis-1-11-without-getting-stuck__hero.jpg",
+        "local_path": "images/wellgems__how-to-remember-what-you-read-in-the-bible__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:%27Main_Path%27_bridleway_at_High_Beach,_Epping_Forest,_Essex_England_1.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg/1920px-%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:%27Main_Path%27_bridleway_at_High_Beach,_Epping_Forest,_Essex_England_1.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Acabashi",
+        "attribution_text": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "'Main Path' bridleway at High Beach, Epping Forest, Essex England 1",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "c3985fd3d1b517bd29fd32005d2f36d540a43da19060a09bb8d061f63df18f46",
+        "bytes": 2393839
+      }
+    ]
+  },
+  {
+    "slug": "how-to-keep-a-scripture-journal-that-lasts",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "How to Keep a Scripture Journal That Lasts",
+        "filename": "wellgems__how-to-keep-a-scripture-journal-that-lasts__hero.jpg",
+        "local_path": "images/wellgems__how-to-remember-what-you-read-in-the-bible__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Acebuche_Centenario_(Ancient_Olive_Tree).jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg/1920px-Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Acebuche_Centenario_(Ancient_Olive_Tree).jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "AngPz91",
+        "attribution_text": "AngPz91, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Acebuche Centenario (Ancient Olive Tree)",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "b6a58d0d4f9190f058ddde67e6cd82dccbccf31fe8fd8f201bab5bca9f915321",
+        "bytes": 1604611
+      }
+    ]
+  },
+  {
+    "slug": "how-to-read-the-gospels-in-order",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "How to Read the Gospels in Order",
+        "filename": "wellgems__how-to-read-the-gospels-in-order__hero.jpg",
+        "local_path": "images/wellgems__how-to-remember-what-you-read-in-the-bible__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Br%C3%BCgge_(B),_St.-Salvator-Kathedrale_--_2018_--_8559.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg/1920px-Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_St.-Salvator-Kathedrale_--_2018_--_8559.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Dietmar Rabich",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Brügge (B), St. Salvator Kathedrale   2018   8559",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "52e54527fa9342c46edd40ecfd205262fb5f3e8bc37d6d4da7573a4439799491",
+        "bytes": 491974
+      }
+    ]
+  },
+  {
+    "slug": "isaiah-40-and-waiting-without-quitting",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Isaiah 40 and Waiting Without Quitting",
+        "filename": "wellgems__isaiah-40-and-waiting-without-quitting__hero.jpg",
+        "local_path": "images/wellgems__what-changes-when-you-read-your-bible-4-times-a-week__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:A_journal_writing_book.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/A_journal_writing_book.jpg/1920px-A_journal_writing_book.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:A_journal_writing_book.jpg",
+        "license_type": "CC0",
+        "photographer": "David Schwarzenberg",
+        "attribution_text": "David Schwarzenberg, CC0, via Wikimedia Commons",
+        "alt_text": "A journal writing book",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "d5796cb9a94c77fca319b0725a6ff5f5f70aa7a2d4ceb023d5b7002761919ec2",
+        "bytes": 675857
+      }
+    ]
+  },
+  {
+    "slug": "john-1-slowly-the-word-in-the-beginning",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "John 1 Slowly: The Word in the Beginning",
+        "filename": "wellgems__john-1-slowly-the-word-in-the-beginning__hero.jpg",
+        "local_path": "images/wellgems__what-changes-when-you-read-your-bible-4-times-a-week__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Gutenberg_Bible_Mainz_Copy.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gutenberg_Bible_Mainz_Copy.jpg/1920px-Gutenberg_Bible_Mainz_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_Mainz_Copy.jpg",
+        "license_type": "CC BY 2.0",
+        "photographer": "Antonio Zugaldia from Washington, D.C., United States",
+        "attribution_text": "Antonio Zugaldia from Washington, D.C., United States, CC BY 2.0, via Wikimedia Commons",
+        "alt_text": "Gutenberg Bible Mainz Copy",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "0de1b27b75330656c28b8b990a6cb5786de34f0f608b130faf6e0035c46d74c1",
+        "bytes": 642370
+      }
+    ]
+  },
+  {
+    "slug": "memorising-romans-8-in-pieces",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Memorising Romans 8 in Pieces",
+        "filename": "wellgems__memorising-romans-8-in-pieces__hero.jpg",
+        "local_path": "images/wellgems__what-changes-when-you-read-your-bible-4-times-a-week__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Bible_Reading.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bible_Reading.jpg/1920px-Bible_Reading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bible_Reading.jpg",
+        "license_type": "CC0",
+        "photographer": "Nibeza",
+        "attribution_text": "Nibeza, CC0, via Wikimedia Commons",
+        "alt_text": "Bible Reading",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "b80fa90cf5a79c515bfcf5d72a3ab37ba4d9cdef8e58060a97f6ff15a9cb8abb",
+        "bytes": 1003241
+      }
+    ]
+  },
+  {
+    "slug": "night-prayer-with-scripture-a-simple-pattern",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Night Prayer With Scripture: A Simple Pattern",
+        "filename": "wellgems__night-prayer-with-scripture-a-simple-pattern__hero.jpg",
+        "local_path": "images/wellgems__i-wish-someone-taught-me-this-when-i-started-reading-the-bible__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Bacolod_Cathedral_Candle_Prayer_Area,_Negros_Occidental,_Sep_2026.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg/1920px-Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bacolod_Cathedral_Candle_Prayer_Area,_Negros_Occidental,_Sep_2026.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Ralff Nestor Nacor",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Bacolod Cathedral Candle Prayer Area, Negros Occidental, Sep 2026",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "dec23093101cbc4400455c59fc711951d6948357d2d758da2fb44ed3210f7b13",
+        "bytes": 651183
+      }
+    ]
+  },
+  {
+    "slug": "praying-scripture-word-for-word",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Praying Scripture Word for Word",
+        "filename": "wellgems__praying-scripture-word-for-word__hero.jpg",
+        "local_path": "images/wellgems__i-wish-someone-taught-me-this-when-i-started-reading-the-bible__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Foggy_Watch_Hill_Cove_sunrise.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Foggy_Watch_Hill_Cove_sunrise.jpg/1920px-Foggy_Watch_Hill_Cove_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Foggy_Watch_Hill_Cove_sunrise.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Juliancolton",
+        "attribution_text": "Juliancolton, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Foggy Watch Hill Cove sunrise",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "311fa7a389dffc9e82cb4f75973606470af34ce8dcdc221664f0cf2782457985",
+        "bytes": 144039
+      }
+    ]
+  },
+  {
+    "slug": "proverbs-in-31-days-a-chapter-a-day",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Proverbs in 31 Days: A Chapter a Day",
+        "filename": "wellgems__proverbs-in-31-days-a-chapter-a-day__hero.jpg",
+        "local_path": "images/wellgems__i-wish-someone-taught-me-this-when-i-started-reading-the-bible__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg",
+        "license_type": "CC BY-SA 3.0",
+        "photographer": "AlsosforestCyprus",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "alt_text": "Alsos forest path for pedestrians in Nicosia Republic of Cyprus",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "a79def03e14a3d5050d8b83615207718c00bf150583532239e1eea31dc5596c7",
+        "bytes": 1202339
+      }
+    ]
+  },
+  {
+    "slug": "psalm-23-line-by-line",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Psalm 23 Line by Line",
+        "filename": "wellgems__psalm-23-line-by-line__hero.jpg",
+        "local_path": "images/wellgems__4-ways-to-read-your-bible__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Altar_--_2019_--_3113-7.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg/1920px-D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Altar_--_2019_--_3113-7.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Dietmar Rabich",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "6517c987d248f13b79430dcf2cef55c9079c4410001bea725eca1fd543e5bf36",
+        "bytes": 588172
+      }
+    ]
+  },
+  {
+    "slug": "psalm-91-at-night-reading-it-slowly-before-sleep",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Psalm 91 at Night: Reading It Slowly Before Sleep",
+        "filename": "wellgems__psalm-91-at-night-reading-it-slowly-before-sleep__hero.jpg",
+        "local_path": "images/wellgems__4-ways-to-read-your-bible__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Emerson%27s_study_(showing_shelves_of_books,_fireplace_and_desk)_LCCN96508062.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg/1920px-Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Emerson%27s_study_(showing_shelves_of_books,_fireplace_and_desk)_LCCN96508062.jpg",
+        "license_type": "Public domain",
+        "photographer": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+        "attribution_text": "Miscellaneous Items in High Demand, PPOC, Library of Congress, Public domain, via Wikimedia Commons",
+        "alt_text": "Emerson's study (showing shelves of books, fireplace and desk) LCCN96508062",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "83f0022add614741ce31207f36a5ed9b00fbc9b5c87a17bb3d90db2d5cff2f45",
+        "bytes": 539903
+      }
+    ]
+  },
+  {
+    "slug": "reading-lament-psalms-when-prayers-feel-flat",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Reading Lament Psalms When Prayers Feel Flat",
+        "filename": "wellgems__reading-lament-psalms-when-prayers-feel-flat__hero.jpg",
+        "local_path": "images/wellgems__4-ways-to-read-your-bible__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Journaling_over_coffee_(Unsplash).jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Journaling_over_coffee_%28Unsplash%29.jpg/1920px-Journaling_over_coffee_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Journaling_over_coffee_(Unsplash).jpg",
+        "license_type": "CC0",
+        "photographer": "Thought Catalog thoughtcatalog",
+        "attribution_text": "Thought Catalog thoughtcatalog, CC0, via Wikimedia Commons",
+        "alt_text": "Journaling over coffee (Unsplash)",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "9ea28553a13d3482c35ff6de959c473b9f8ffbd7bafaac539ec681d42928ff5f",
+        "bytes": 404726
+      }
+    ]
+  },
+  {
+    "slug": "romans-for-beginners-the-argument-in-plain-words",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Romans for Beginners: The Argument in Plain Words",
+        "filename": "wellgems__romans-for-beginners-the-argument-in-plain-words__hero.jpg",
+        "local_path": "images/wellgems__bible-study-backwards-start-with-the-question__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Jean-Baptiste_Greuze_-_Reading_the_bible.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jean-Baptiste_Greuze_-_Reading_the_bible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze_-_Reading_the_bible.jpg",
+        "license_type": "Public domain",
+        "photographer": "Jean-Baptiste Greuze",
+        "attribution_text": "Jean-Baptiste Greuze, Public domain, via Wikimedia Commons",
+        "alt_text": "Jean Baptiste Greuze   Reading the bible",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "9d470f48940b7c6c3d94c866fbfdc5d03cad0e5296f0615879d0997846c1bf08",
+        "bytes": 2428650
+      }
+    ]
+  },
+  {
+    "slug": "verses-for-courage-before-a-hard-conversation",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Verses for Courage Before a Hard Conversation",
+        "filename": "wellgems__verses-for-courage-before-a-hard-conversation__hero.jpg",
+        "local_path": "images/wellgems__bible-study-backwards-start-with-the-question__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:BRUC_Praying_Hands_Window.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/BRUC_Praying_Hands_Window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:BRUC_Praying_Hands_Window.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Robert Adamski",
+        "attribution_text": "Robert Adamski, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "BRUC Praying Hands Window",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "98a6c02f04c5e30639de3c4a1e2d6ac8aeb21c3eca40bf00096ef862cfec7c33",
+        "bytes": 961784
+      }
+    ]
+  },
+  {
+    "slug": "verses-to-read-when-anxiety-spikes-at-2am",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "Verses to Read When Anxiety Spikes at 2am",
+        "filename": "wellgems__verses-to-read-when-anxiety-spikes-at-2am__hero.jpg",
+        "local_path": "images/wellgems__bible-study-backwards-start-with-the-question__rhythm.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Candle_Prayer_Area,_Divine_Mercy_Shrine,_Marilao,_Bulacan,_Aug_2026.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg/1920px-Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Candle_Prayer_Area,_Divine_Mercy_Shrine,_Marilao,_Bulacan,_Aug_2026.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Ralff Nestor Nacor",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Candle Prayer Area, Divine Mercy Shrine, Marilao, Bulacan, Aug 2026",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "9166ada8fe800c27c6d6170b6d47288035f2d232d88a67b9bf27ba9832c19fd3",
+        "bytes": 751049
+      }
+    ]
+  },
+  {
+    "slug": "what-be-still-actually-asks-of-you",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "What 'Be Still' Actually Asks of You",
+        "filename": "wellgems__what-be-still-actually-asks-of-you__hero.jpg",
+        "local_path": "images/wellgems__the-only-bible-reading-plan-youll-ever-need__context.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg",
+        "license_type": "CC BY-SA 3.0",
+        "photographer": "AlsosforestCyprus",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "alt_text": "Alsos forest path for pedestrians summer in Nicosia Republic of Cyprus",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "e9c096e52309ea1bb04aa3060623a9857f4b109e79876ee2eece0ab0023d18d6",
+        "bytes": 945829
+      }
+    ]
+  },
+  {
+    "slug": "when-you-cant-sleep-read-these-psalms",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "target_heading": "When You Can't Sleep, Read These Psalms",
+        "filename": "wellgems__when-you-cant-sleep-read-these-psalms__hero.jpg",
+        "local_path": "images/wellgems__the-only-bible-reading-plan-youll-ever-need__practice.jpg",
+        "source": "Wikimedia Commons",
+        "source_photo_id": "File:Gnarled_olive_tree_near_En_el-Kezbe.jpg",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gnarled_olive_tree_near_En_el-Kezbe.jpg/1920px-Gnarled_olive_tree_near_En_el-Kezbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gnarled_olive_tree_near_En_el-Kezbe.jpg",
+        "license_type": "CC BY-SA 4.0",
+        "photographer": "Davidbena",
+        "attribution_text": "Davidbena, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Gnarled olive tree near En el Kezbe",
+        "caption_text": "Begin with Scripture open and one clear next step.",
+        "target_app_url": "https://wellgems.app",
+        "sha256": "b1764fac70fd0e3ca910aec03513de1ad16761e46ed6a9b7234fef37071043ea",
+        "bytes": 2766976
       }
     ]
   }

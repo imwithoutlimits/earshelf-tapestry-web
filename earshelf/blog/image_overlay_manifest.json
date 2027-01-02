@@ -1575,6 +1575,486 @@
           "sha256": "1c3558847a4c77295731e2ff8f310aff35f017d36adff110351d842cb042afc1"
         }
       ]
+    },
+    {
+      "slug": "book-clubs-for-people-who-hate-book-clubs",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Book Clubs for People Who Hate Book Clubs",
+          "filename": "finishora__book-clubs-for-people-who-hate-book-clubs__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora/images/finishora__why-your-reading-habit-keeps-failing__too-many-books.jpg",
+          "source": "Pexels",
+          "source_photo_id": "1148399",
+          "source_url": "https://images.pexels.com/photos/1148399/pexels-photo-1148399.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/selective-focus-photo-of-pile-of-assorted-title-books-1148399/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Alexander Grey",
+          "attribution_text": "Photo by Alexander Grey on Pexels",
+          "alt_text": "Tall stack of colourful hardcover books on a table",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "sha256": "f4dc1cae9d9c8ae3ea44859a821769135a3e60720cc78ff6936b065e8e872a3a",
+          "bytes": 42066
+        }
+      ]
+    },
+    {
+      "slug": "building-a-second-brain-from-what-you-actually-read",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Building a Second Brain From What You Actually Read",
+          "filename": "finishora__building-a-second-brain-from-what-you-actually-read__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora/images/finishora__why-your-reading-habit-keeps-failing__daily-cue.jpg",
+          "source": "Pexels",
+          "source_photo_id": "1632071",
+          "source_url": "https://images.pexels.com/photos/1632071/pexels-photo-1632071.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/woman-reading-a-book-1632071/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Yaroslav Shuraev",
+          "attribution_text": "Photo by Yaroslav Shuraev on Pexels",
+          "alt_text": "Woman reading a book at a table in a garden with autumn leaves",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "sha256": "25695084a66ccbd938c41b71f669e88073982c88b9cf7fc954966fcc0826df9b",
+          "bytes": 169767
+        }
+      ]
+    },
+    {
+      "slug": "cornell-notes-for-nonfiction-readers",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Cornell Notes for Nonfiction Readers",
+          "filename": "finishora__cornell-notes-for-nonfiction-readers__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora/images/finishora__why-your-reading-habit-keeps-failing__listening.jpg",
+          "source": "Pexels",
+          "source_photo_id": "4947406",
+          "source_url": "https://images.pexels.com/photos/4947406/pexels-photo-4947406.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/headphones-near-smartphone-and-cappuccino-on-cafe-table-4947406/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Maria Orlova",
+          "attribution_text": "Photo by Maria Orlova on Pexels",
+          "alt_text": "Headphones, smartphone, book and cappuccino on a cafe table",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "sha256": "94e7f19b1ecc4b808ccdac0c235f10898bfd079933b9cbfc3153b6008cbf5076",
+          "bytes": 85296
+        }
+      ]
+    },
+    {
+      "slug": "from-notes-to-decisions-using-what-you-read-at-work",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "From Notes to Decisions: Using What You Read at Work",
+          "filename": "finishora__from-notes-to-decisions-using-what-you-read-at-work__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora/images/finishora__why-your-reading-habit-keeps-failing__remember.jpg",
+          "source": "Pexels",
+          "source_photo_id": "373465",
+          "source_url": "https://images.pexels.com/photos/373465/pexels-photo-373465.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/blur-book-girl-hands-373465/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Leah Newhouse",
+          "attribution_text": "Photo by Leah Newhouse on Pexels",
+          "alt_text": "Woman holding an open book in front of a brick wall",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "sha256": "c6c8ce2d209259ac685a670bd7baca585c51f5841cec887f9676bfd5c7a909d1",
+          "bytes": 68681
+        }
+      ]
+    },
+    {
+      "slug": "how-to-choose-your-next-book-without-wasting-a-week",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "How to Choose Your Next Book Without Wasting a Week",
+          "filename": "finishora__how-to-choose-your-next-book-without-wasting-a-week__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-finish-the-books-you-start/images/finishora__how-to-finish-the-books-you-start__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "7034220",
+          "source_url": "https://images.pexels.com/photos/7034220/pexels-photo-7034220.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/young-female-reading-book-in-light-room-7034220/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "George Milton",
+          "attribution_text": "Photo by George Milton on Pexels",
+          "alt_text": "Young woman reading a book with coffee in a light room",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 39926,
+          "sha256": "4378dd720bbadc801dc7a91efd61ddebf007849d5a483e98bf406af95586ca87"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-read-a-book-a-week-with-a-full-time-job",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "How to Read a Book a Week With a Full-Time Job",
+          "filename": "finishora__how-to-read-a-book-a-week-with-a-full-time-job__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-finish-the-books-you-start/images/finishora__how-to-finish-the-books-you-start__practice.jpg",
+          "source": "Pexels",
+          "source_photo_id": "19314243",
+          "source_url": "https://images.pexels.com/photos/19314243/pexels-photo-19314243.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/person-wearing-hoodie-writing-in-notebook-19314243/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "C.T. PHAT",
+          "attribution_text": "Photo by C.T. PHAT on Pexels",
+          "alt_text": "Student in a hoodie writing notes at a wooden study desk",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 74805,
+          "sha256": "9d11904970d0d32e21d4a9b623496b615c27f9d9e5225b3d0394a13d0b7f8537"
+        }
+      ]
+    },
+    {
+      "slug": "i-quit-social-media-to-read-more-heres-what-stuck",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "I Quit Social Media to Read More. Here's What Stuck",
+          "filename": "finishora__i-quit-social-media-to-read-more-heres-what-stuck__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-finish-the-books-you-start/images/finishora__how-to-finish-the-books-you-start__mistakes.jpg",
+          "source": "Pexels",
+          "source_photo_id": "7251104",
+          "source_url": "https://images.pexels.com/photos/7251104/pexels-photo-7251104.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/a-man-listening-to-music-while-riding-a-train-7251104/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "MART PRODUCTION",
+          "attribution_text": "Photo by MART PRODUCTION on Pexels",
+          "alt_text": "Man wearing headphones and holding a book on a train",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 92045,
+          "sha256": "e4964090dd8186b424296be2f77f7c85eb59ef18c9a1cbfd4adc27ccff4d1687"
+        }
+      ]
+    },
+    {
+      "slug": "listen-at-1-5x-without-losing-the-thread",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Listen at 1.5x Without Losing the Thread",
+          "filename": "finishora__listen-at-1-5x-without-losing-the-thread__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/why-you-cant-remember-what-you-read/images/finishora__why-you-cant-remember-what-you-read__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "9490233",
+          "source_url": "https://images.pexels.com/photos/9490233/pexels-photo-9490233.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/young-woman-standing-in-a-library-and-reading-a-book-9490233/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Yaroslav Shuraev",
+          "attribution_text": "Photo by Yaroslav Shuraev on Pexels",
+          "alt_text": "Woman reading a book in a library with wooden bookshelves",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 58089,
+          "sha256": "4ff275caa061df9e5c145f4803955edf2ca03d41c0127ccdc3600912c0907276"
+        }
+      ]
+    },
+    {
+      "slug": "listen-while-you-walk-the-easiest-reading-slot",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Listen While You Walk: The Easiest Reading Slot",
+          "filename": "finishora__listen-while-you-walk-the-easiest-reading-slot__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/why-you-cant-remember-what-you-read/images/finishora__why-you-cant-remember-what-you-read__practice.jpg",
+          "source": "Pexels",
+          "source_photo_id": "13334651",
+          "source_url": "https://images.pexels.com/photos/13334651/pexels-photo-13334651.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/man-bringing-coffee-to-boyfriend-reading-a-book-13334651/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Mizuno K",
+          "attribution_text": "Photo by Mizuno K on Pexels",
+          "alt_text": "Couple enjoying a relaxed morning at home with coffee and reading",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 58028,
+          "sha256": "55801854dd47aca419b4c312211b0895bef919f484111293ab3ef0dc96bcb47b"
+        }
+      ]
+    },
+    {
+      "slug": "pdfs-papers-reports-one-library-for-work-reading",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "PDFs, Papers, Reports: One Library for Work Reading",
+          "filename": "finishora__pdfs-papers-reports-one-library-for-work-reading__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/why-you-cant-remember-what-you-read/images/finishora__why-you-cant-remember-what-you-read__mistakes.jpg",
+          "source": "Pexels",
+          "source_photo_id": "6779331",
+          "source_url": "https://images.pexels.com/photos/6779331/pexels-photo-6779331.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/a-person-writing-on-a-small-notebook-6779331/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Artem Podrez",
+          "attribution_text": "Photo by Artem Podrez on Pexels",
+          "alt_text": "Hand holding a pen, writing notes in a notebook on a desk",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 16220,
+          "sha256": "6c7035f68762c3a712af17c9e9f94a689787133befeaa72e630f04c18ab86c2a"
+        }
+      ]
+    },
+    {
+      "slug": "re-reading-why-the-second-pass-pays-more",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Re-Reading: Why the Second Pass Pays More",
+          "filename": "finishora__re-reading-why-the-second-pass-pays-more__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/reading-vs-listening-which-helps-you-remember-more/images/finishora__reading-vs-listening-which-helps-you-remember-more__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "34876157",
+          "source_url": "https://images.pexels.com/photos/34876157/pexels-photo-34876157.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/bookshelf-with-stacked-books-in-a-library-34876157/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Ninety Seven Years",
+          "attribution_text": "Photo by Ninety Seven Years on Pexels",
+          "alt_text": "Dimly lit library shelf with a variety of stacked books",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 50797,
+          "sha256": "94ff0126a34ea18c47fe2f5cf2c9473ee930cf42a14b4bda82b0529f357cd3a2"
+        }
+      ]
+    },
+    {
+      "slug": "read-faster-without-skimming-past-the-point",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Read Faster Without Skimming Past the Point",
+          "filename": "finishora__read-faster-without-skimming-past-the-point__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/reading-vs-listening-which-helps-you-remember-more/images/finishora__reading-vs-listening-which-helps-you-remember-more__practice.jpg",
+          "source": "Pexels",
+          "source_photo_id": "6214883",
+          "source_url": "https://images.pexels.com/photos/6214883/pexels-photo-6214883.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/an-afro-haired-man-reading-a-book-in-the-library-6214883/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "cottonbro studio",
+          "attribution_text": "Photo by cottonbro studio on Pexels",
+          "alt_text": "Teenager reading a book in a library surrounded by bookshelves",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 176075,
+          "sha256": "f15f3fbc15b546998e48fa01e0b9123624c40c0db997386c7caa0f0583d61b06"
+        }
+      ]
+    },
+    {
+      "slug": "reading-goals-that-survive-february",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Reading Goals That Survive February",
+          "filename": "finishora__reading-goals-that-survive-february__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/reading-vs-listening-which-helps-you-remember-more/images/finishora__reading-vs-listening-which-helps-you-remember-more__mistakes.jpg",
+          "source": "Pexels",
+          "source_photo_id": "32832427",
+          "source_url": "https://images.pexels.com/photos/32832427/pexels-photo-32832427.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/cozy-morning-with-coffee-and-a-book-32832427/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Letícia Alvares",
+          "attribution_text": "Photo by Letícia Alvares on Pexels",
+          "alt_text": "Person reading a book with flowers and a coffee cup in the morning",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 30447,
+          "sha256": "2cc3d1426f657c545c150c1d05ea2678d7166abd0d1cfa608d3c16d47d31ece3"
+        }
+      ]
+    },
+    {
+      "slug": "reading-in-bed-without-wrecking-your-sleep",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Reading in Bed Without Wrecking Your Sleep",
+          "filename": "finishora__reading-in-bed-without-wrecking-your-sleep__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/audio-plus-print-trick-retention/images/finishora__audio-plus-print-trick-retention__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "29160857",
+          "source_url": "https://images.pexels.com/photos/29160857/pexels-photo-29160857.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/young-man-with-headphones-in-urban-train-station-29160857/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "El gringo photo",
+          "attribution_text": "Photo by El gringo photo on Pexels",
+          "alt_text": "Man listening with headphones in a modern train station",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 62336,
+          "sha256": "2be6f83547a06995b88c877e55698711606b14e2d76fa15ae813a07aa04b5277"
+        }
+      ]
+    },
+    {
+      "slug": "the-note-system-behind-books-that-change-how-you-work",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "The Note System Behind Books That Change How You Work",
+          "filename": "finishora__the-note-system-behind-books-that-change-how-you-work__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/audio-plus-print-trick-retention/images/finishora__audio-plus-print-trick-retention__practice.jpg",
+          "source": "Pexels",
+          "source_photo_id": "20310343",
+          "source_url": "https://images.pexels.com/photos/20310343/pexels-photo-20310343.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/books-in-a-library-20310343/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Sara Er",
+          "attribution_text": "Photo by Sara Er on Pexels",
+          "alt_text": "Stacked books on a wooden bookshelf in a library",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 89068,
+          "sha256": "daf8aafd4223fe27f09093862e94732bba353e3f0a047e69674ca6197657937e"
+        }
+      ]
+    },
+    {
+      "slug": "the-two-book-rule-one-hard-one-easy",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "The Two-Book Rule: One Hard, One Easy",
+          "filename": "finishora__the-two-book-rule-one-hard-one-easy__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/audio-plus-print-trick-retention/images/finishora__audio-plus-print-trick-retention__mistakes.jpg",
+          "source": "Pexels",
+          "source_photo_id": "17759561",
+          "source_url": "https://images.pexels.com/photos/17759561/pexels-photo-17759561.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/gente-mujer-retrato-libro-17759561/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Ludovic Delot",
+          "attribution_text": "Photo by Ludovic Delot on Pexels",
+          "alt_text": "Young woman reading a book in a calm library among shelves",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 48079,
+          "sha256": "2d367ea324d6b8cab488cc29016a73f74d9be286af71d35f61e533523695c76c"
+        }
+      ]
+    },
+    {
+      "slug": "turn-highlights-into-flashcards-in-minutes",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Turn Highlights Into Flashcards in Minutes",
+          "filename": "finishora__turn-highlights-into-flashcards-in-minutes__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-read-every-day-when-youre-busy/images/finishora__how-to-read-every-day-when-youre-busy__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "8101724",
+          "source_url": "https://images.pexels.com/photos/8101724/pexels-photo-8101724.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/a-man-writing-in-the-notebook-8101724/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Mikhail Nilov",
+          "attribution_text": "Photo by Mikhail Nilov on Pexels",
+          "alt_text": "Man writing notes in a notebook at a modern office desk",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 31144,
+          "sha256": "d8f26ce3101e0a3e7a3ad80e868a4aaee21e596196228a15564b5bddf9539c09"
+        }
+      ]
+    },
+    {
+      "slug": "what-to-do-when-a-book-gets-boring-at-page-80",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "What to Do When a Book Gets Boring at Page 80",
+          "filename": "finishora__what-to-do-when-a-book-gets-boring-at-page-80__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-read-every-day-when-youre-busy/images/finishora__how-to-read-every-day-when-youre-busy__practice.jpg",
+          "source": "Pexels",
+          "source_photo_id": "14604125",
+          "source_url": "https://images.pexels.com/photos/14604125/pexels-photo-14604125.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/a-man-wearing-headphones-14604125/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Beyzaa",
+          "attribution_text": "Photo by Beyzaa on Pexels",
+          "alt_text": "Man wearing headphones at a subway station as a train passes",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 66467,
+          "sha256": "02e0ac14b4ce0c87aebc9c7912e2e01d885c80fe4f22dfba90940361dcf8ba02"
+        }
+      ]
+    },
+    {
+      "slug": "why-speed-reading-courses-fail-busy-adults",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Why Speed-Reading Courses Fail Busy Adults",
+          "filename": "finishora__why-speed-reading-courses-fail-busy-adults__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/how-to-read-every-day-when-youre-busy/images/finishora__how-to-read-every-day-when-youre-busy__mistakes.jpg",
+          "source": "Pexels",
+          "source_photo_id": "256559",
+          "source_url": "https://images.pexels.com/photos/256559/pexels-photo-256559.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/stack-of-books-in-shelf-256559/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Pixabay",
+          "attribution_text": "Photo by Pixabay on Pexels",
+          "alt_text": "Modern library with organised bookshelves and a well-lit aisle",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 130692,
+          "sha256": "65767e584b2bf81ba5e17b201ff8806e18d36132a5cbb4f8114e69f0adf85572"
+        }
+      ]
+    },
+    {
+      "slug": "your-reading-list-is-lying-to-you-audit-it",
+      "app_slug": "finishora",
+      "visual_assets": [
+        {
+          "slot_id": "hero",
+          "target_heading": "Your Reading List Is Lying to You. Audit It",
+          "filename": "finishora__your-reading-list-is-lying-to-you-audit-it__hero.jpg",
+          "local_path": "~/workspace/blog-batch-2026-12-28/finishora-remaining/posts/habit-stacking-for-readers/images/finishora__habit-stacking-for-readers__evidence.jpg",
+          "source": "Pexels",
+          "source_photo_id": "13262531",
+          "source_url": "https://images.pexels.com/photos/13262531/pexels-photo-13262531.jpeg?auto=compress&w=1260&h=750&dpr=1",
+          "source_page_url": "https://www.pexels.com/photo/person-behind-a-wooden-table-reading-a-book-while-having-coffee-13262531/",
+          "license_type": "Pexels License (free to use; attribution not required)",
+          "photographer": "Bacho Grigolia",
+          "attribution_text": "Photo by Bacho Grigolia on Pexels",
+          "alt_text": "Reading a book with coffee in warm sunlight indoors",
+          "caption_text": "Start small, return often: the system beats the burst.",
+          "target_app_url": "https://finishora.app",
+          "bytes": 98567,
+          "sha256": "0bf3d3417a4af3730914c44131ded6c8ecb24d6d627a96b13bdc19651b10ea0e"
+        }
+      ]
     }
   ]
 }
