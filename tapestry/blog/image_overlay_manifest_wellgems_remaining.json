@@ -13,8 +13,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Complutensian_Polyglot_Bible%2C_open_face.jpg/1920px-Complutensian_Polyglot_Bible%2C_open_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Complutensian_Polyglot_Bible,_open_face.jpg",
         "license_type": "Public domain",
-        "photographer": "Juan de Brocar Antonio de Nebrija Hern\u00e1n N\u00fa\u00f1ez de Toledo Alfonso de Zamora",
-        "attribution_text": "Juan de Brocar Antonio de Nebrija Hern\u00e1n N\u00fa\u00f1ez de Toledo Alfonso de Zamora, Public domain, via Wikimedia Commons",
+        "photographer": "Juan de Brocar Antonio de Nebrija Hernán Núñez de Toledo Alfonso de Zamora",
+        "attribution_text": "Juan de Brocar Antonio de Nebrija Hernán Núñez de Toledo Alfonso de Zamora, Public domain, via Wikimedia Commons",
         "alt_text": "Complutensian Polyglot Bible, open face",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
@@ -33,7 +33,7 @@
         "license_type": "Public domain",
         "photographer": "Didier Descouens",
         "attribution_text": "Didier Descouens, Public domain, via Wikimedia Commons",
-        "alt_text": "(Toulouse) La Lecture de la bible   Th\u00e9odule Ribot   Bordeaux, mus\u00e9e des beaux arts",
+        "alt_text": "(Toulouse) La Lecture de la bible   Théodule Ribot   Bordeaux, musée des beaux arts",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
         "sha256": "32f04822911344c4de1ab42b0484c0228204b121db7af9583d80da79342d56f5",
@@ -49,9 +49,9 @@
         "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
         "license_type": "CC BY-SA 4.0",
-        "photographer": "Albrecht D\u00fcrer",
-        "attribution_text": "Albrecht D\u00fcrer, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "Albrecht D\u00fcrer   Betende H\u00e4nde, 1508",
+        "photographer": "Albrecht Dürer",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
         "caption_text": "Small, repeated practice is where change happens.",
         "target_app_url": "https://wellgems.app",
         "sha256": "9390a69d3115fc11c008f10b856d0f0447fc1843de646efb50b25de38471aa50",
@@ -147,7 +147,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "Br\u00fcgge (B), St. Salvator Kathedrale   2018   8559",
+        "alt_text": "Brügge (B), St. Salvator Kathedrale   2018   8559",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "52e54527fa9342c46edd40ecfd205262fb5f3e8bc37d6d4da7573a4439799491",
@@ -247,9 +247,9 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg/1920px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands,_1508_-_Google_Art_Project.jpg",
         "license_type": "Public domain",
-        "photographer": "Albrecht D\u00fcrer",
-        "attribution_text": "Albrecht D\u00fcrer, Public domain, via Wikimedia Commons",
-        "alt_text": "Albrecht D\u00fcrer   Praying Hands, 1508   Google Art Project",
+        "photographer": "Albrecht Dürer",
+        "attribution_text": "Albrecht Dürer, Public domain, via Wikimedia Commons",
+        "alt_text": "Albrecht Dürer   Praying Hands, 1508   Google Art Project",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "b50c8366f168d8c87c02e06d6d0a1b9fd1299795a392d1782eeef67d0c9f24db",
@@ -317,7 +317,7 @@
     "visual_assets": [
       {
         "slot_id": "hero",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__hero.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__hero.jpg",
         "source": "Wikimedia Commons",
@@ -327,7 +327,7 @@
         "license_type": "CC BY-SA 3.0",
         "photographer": "Hans Hillewaert",
         "attribution_text": "Hans Hillewaert, CC BY-SA 3.0, via Wikimedia Commons",
-        "alt_text": "El Perell\u00f3   Old olive tree",
+        "alt_text": "El Perelló   Old olive tree",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "8f7d555defe57366accf1e6b3e8e4b43e2d81c5e349978f08c1f112de75e1cab",
@@ -335,7 +335,7 @@
       },
       {
         "slot_id": "context",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__context.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__context.jpg",
         "source": "Wikimedia Commons",
@@ -345,7 +345,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
         "sha256": "6517c987d248f13b79430dcf2cef55c9079c4410001bea725eca1fd543e5bf36",
@@ -353,7 +353,7 @@
       },
       {
         "slot_id": "practice",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__practice.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__practice.jpg",
         "source": "Wikimedia Commons",
@@ -371,7 +371,7 @@
       },
       {
         "slot_id": "rhythm",
-        "target_heading": "4 Ways to Read Your Bible \u2014 And When to Use Each",
+        "target_heading": "4 Ways to Read Your Bible — And When to Use Each",
         "filename": "wellgems__4-ways-to-read-your-bible__rhythm.jpg",
         "local_path": "images/wellgems__4-ways-to-read-your-bible__rhythm.jpg",
         "source": "Wikimedia Commons",
@@ -537,7 +537,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Heilig Kreuz Kirche, Innenansicht   2019   3022 6",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Innenansicht   2019   3022 6",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "cc7cd74105489549d616d3815b0c86813c638a9a9c32536ebe3194548a63b2f7",
@@ -615,7 +615,7 @@
         "license_type": "CC0",
         "photographer": "Armin Pangerl",
         "attribution_text": "Armin Pangerl, CC0, via Wikimedia Commons",
-        "alt_text": "Istv\u00e1n Bencsik, Betende H\u00e4nde",
+        "alt_text": "István Bencsik, Betende Hände",
         "caption_text": "A rhythm you return to becomes a well you draw from.",
         "target_app_url": "https://wellgems.app",
         "sha256": "bb3ccf6dd2fa19790b053b828d0fb864341d80e5cc898364565d8d4c39f43f75",
@@ -717,7 +717,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, Kirchspiel, St. Jakobus Kirche, Chor und Altar   2022   4184 8",
+        "alt_text": "Dülmen, Kirchspiel, St. Jakobus Kirche, Chor und Altar   2022   4184 8",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "d614341a4398ed90e19269639a20c390045b716ccaf615213b6bc5922ea97dd5",
@@ -795,7 +795,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2018   0773",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2018   0773",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "b023aab250cc308880e8426d6ae94e624736cf7b56d038bfab821a4f5c526ba3",
@@ -873,7 +873,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2018   0596 8",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2018   0596 8",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "9a1c854c1d4ebb48e79e206429fa697b4f1b84a0ca48fa28cf72902d1b608b55",
@@ -985,8 +985,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Forest_Path_%283016052091%29.jpg/1920px-Forest_Path_%283016052091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Forest_Path_(3016052091).jpg",
         "license_type": "CC BY 2.0",
-        "photographer": "Axel Kristinsson from Reykjav\u00edk, Iceland",
-        "attribution_text": "Axel Kristinsson from Reykjav\u00edk, Iceland, CC BY 2.0, via Wikimedia Commons",
+        "photographer": "Axel Kristinsson from Reykjavík, Iceland",
+        "attribution_text": "Axel Kristinsson from Reykjavík, Iceland, CC BY 2.0, via Wikimedia Commons",
         "alt_text": "Forest Path (3016052091)",
         "caption_text": "Small, repeated practice is where change happens.",
         "target_app_url": "https://wellgems.app",
@@ -1029,7 +1029,7 @@
         "license_type": "CC BY-SA 4.0",
         "photographer": "Dietmar Rabich",
         "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-        "alt_text": "D\u00fclmen, St. Viktor Kirche, Innenansicht   2020   6115",
+        "alt_text": "Dülmen, St. Viktor Kirche, Innenansicht   2020   6115",
         "caption_text": "Begin with Scripture open and one clear next step.",
         "target_app_url": "https://wellgems.app",
         "sha256": "37f945f887100f52504afd0b7c74bd2575df6d0e6442059c787912b0d623083b",
@@ -1357,8 +1357,8 @@
         "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg/1920px-Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "source_page_url": "https://commons.wikimedia.org/wiki/File:Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg",
         "license_type": "CC BY 2.0",
-        "photographer": "Mori / Office of the President (\u4e2d\u83ef\u6c11\u570b\u7e3d\u7d71\u5e9c)",
-        "attribution_text": "Mori / Office of the President (\u4e2d\u83ef\u6c11\u570b\u7e3d\u7d71\u5e9c), CC BY 2.0, via Wikimedia Commons",
+        "photographer": "Mori / Office of the President (中華民國總統府)",
+        "attribution_text": "Mori / Office of the President (中華民國總統府), CC BY 2.0, via Wikimedia Commons",
         "alt_text": "Woman with praying hands in member uniform of Tzu Chi 2019 05 12",
         "caption_text": "Context turns a verse into an encounter.",
         "target_app_url": "https://wellgems.app",
@@ -1478,6 +1478,846 @@
         "target_app_url": "https://wellgems.app",
         "sha256": "62fd7eda71f68f1f3ac0ced2846b98634dc55e7b116c387acdc6d1238d3281d2",
         "bytes": 590130
+      }
+    ]
+  },
+  {
+    "slug": "a-7-day-plan-through-philippians",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg/1920px-%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "(Toulouse) La Lecture de la bible   Théodule Ribot   Bordeaux, musée des beaux arts",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:(Toulouse)_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux,_mus%C3%A9e_des_beaux-arts.jpg",
+        "attribution_text": "Didier Descouens, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__a-7-day-plan-through-philippians__hero.jpg",
+        "target_heading": "a-7-day-plan-through-philippians"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__a-7-day-plan-through-philippians__context.jpg",
+        "target_heading": "a-7-day-plan-through-philippians"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/7_brennende_Opferlichter.JPG/1920px-7_brennende_Opferlichter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "7 brennende Opferlichter",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:7_brennende_Opferlichter.JPG",
+        "attribution_text": "4028mdk09, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__a-7-day-plan-through-philippians__practice.jpg",
+        "target_heading": "a-7-day-plan-through-philippians"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/A_September_sunrise_on_Eildon_Mid_Hill_-_geograph.org.uk_-_6614791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "A September sunrise on Eildon Mid Hill   geograph.org.uk   6614791",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:A_September_sunrise_on_Eildon_Mid_Hill_-_geograph.org.uk_-_6614791.jpg",
+        "attribution_text": "Walter Baxter, CC BY-SA 2.0, via Wikimedia Commons",
+        "filename": "wellgems__a-7-day-plan-through-philippians__rhythm.jpg",
+        "target_heading": "a-7-day-plan-through-philippians"
+      }
+    ]
+  },
+  {
+    "slug": "bible-verses-for-strength-on-hard-days",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__bible-verses-for-strength-on-hard-days__hero.jpg",
+        "target_heading": "bible-verses-for-strength-on-hard-days"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg/1920px-%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "'Main Path' bridleway at High Beach, Epping Forest, Essex England 1",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:%27Main_Path%27_bridleway_at_High_Beach,_Epping_Forest,_Essex_England_1.jpg",
+        "attribution_text": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__bible-verses-for-strength-on-hard-days__context.jpg",
+        "target_heading": "bible-verses-for-strength-on-hard-days"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg/1920px-Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Acebuche Centenario (Ancient Olive Tree)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Acebuche_Centenario_(Ancient_Olive_Tree).jpg",
+        "attribution_text": "AngPz91, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__bible-verses-for-strength-on-hard-days__practice.jpg",
+        "target_heading": "bible-verses-for-strength-on-hard-days"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg/1920px-Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Brügge (B), St. Salvator Kathedrale   2018   8559",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_St.-Salvator-Kathedrale_--_2018_--_8559.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__bible-verses-for-strength-on-hard-days__rhythm.jpg",
+        "target_heading": "bible-verses-for-strength-on-hard-days"
+      }
+    ]
+  },
+  {
+    "slug": "ecclesiastes-for-burned-out-workers",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/7_brennende_Opferlichter.JPG/1920px-7_brennende_Opferlichter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "7 brennende Opferlichter",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:7_brennende_Opferlichter.JPG",
+        "attribution_text": "4028mdk09, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__ecclesiastes-for-burned-out-workers__hero.jpg",
+        "target_heading": "ecclesiastes-for-burned-out-workers"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/A_journal_writing_book.jpg/1920px-A_journal_writing_book.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "A journal writing book",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:A_journal_writing_book.jpg",
+        "attribution_text": "David Schwarzenberg, CC0, via Wikimedia Commons",
+        "filename": "wellgems__ecclesiastes-for-burned-out-workers__context.jpg",
+        "target_heading": "ecclesiastes-for-burned-out-workers"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gutenberg_Bible_Mainz_Copy.jpg/1920px-Gutenberg_Bible_Mainz_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Gutenberg Bible Mainz Copy",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_Mainz_Copy.jpg",
+        "attribution_text": "Antonio Zugaldia from Washington, D.C., United States, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__ecclesiastes-for-burned-out-workers__practice.jpg",
+        "target_heading": "ecclesiastes-for-burned-out-workers"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bible_Reading.jpg/1920px-Bible_Reading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Bible Reading",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bible_Reading.jpg",
+        "attribution_text": "Nibeza, CC0, via Wikimedia Commons",
+        "filename": "wellgems__ecclesiastes-for-burned-out-workers__rhythm.jpg",
+        "target_heading": "ecclesiastes-for-burned-out-workers"
+      }
+    ]
+  },
+  {
+    "slug": "genesis-1-11-without-getting-stuck",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg/1920px-%27Main_Path%27_bridleway_at_High_Beach%2C_Epping_Forest%2C_Essex_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "'Main Path' bridleway at High Beach, Epping Forest, Essex England 1",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:%27Main_Path%27_bridleway_at_High_Beach,_Epping_Forest,_Essex_England_1.jpg",
+        "attribution_text": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__genesis-1-11-without-getting-stuck__hero.jpg",
+        "target_heading": "genesis-1-11-without-getting-stuck"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg/1920px-Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Bacolod Cathedral Candle Prayer Area, Negros Occidental, Sep 2026",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bacolod_Cathedral_Candle_Prayer_Area,_Negros_Occidental,_Sep_2026.jpg",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__genesis-1-11-without-getting-stuck__context.jpg",
+        "target_heading": "genesis-1-11-without-getting-stuck"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Foggy_Watch_Hill_Cove_sunrise.jpg/1920px-Foggy_Watch_Hill_Cove_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Foggy Watch Hill Cove sunrise",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Foggy_Watch_Hill_Cove_sunrise.jpg",
+        "attribution_text": "Juliancolton, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__genesis-1-11-without-getting-stuck__practice.jpg",
+        "target_heading": "genesis-1-11-without-getting-stuck"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Alsos forest path for pedestrians in Nicosia Republic of Cyprus",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__genesis-1-11-without-getting-stuck__rhythm.jpg",
+        "target_heading": "genesis-1-11-without-getting-stuck"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-keep-a-scripture-journal-that-lasts",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg/1920px-Acebuche_Centenario_%28Ancient_Olive_Tree%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Acebuche Centenario (Ancient Olive Tree)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Acebuche_Centenario_(Ancient_Olive_Tree).jpg",
+        "attribution_text": "AngPz91, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-keep-a-scripture-journal-that-lasts__hero.jpg",
+        "target_heading": "how-to-keep-a-scripture-journal-that-lasts"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg/1920px-D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Altar_--_2019_--_3113-7.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-keep-a-scripture-journal-that-lasts__context.jpg",
+        "target_heading": "how-to-keep-a-scripture-journal-that-lasts"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg/1920px-Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Emerson's study (showing shelves of books, fireplace and desk) LCCN96508062",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Emerson%27s_study_(showing_shelves_of_books,_fireplace_and_desk)_LCCN96508062.jpg",
+        "attribution_text": "Miscellaneous Items in High Demand, PPOC, Library of Congress, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__how-to-keep-a-scripture-journal-that-lasts__practice.jpg",
+        "target_heading": "how-to-keep-a-scripture-journal-that-lasts"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Journaling_over_coffee_%28Unsplash%29.jpg/1920px-Journaling_over_coffee_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Journaling over coffee (Unsplash)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Journaling_over_coffee_(Unsplash).jpg",
+        "attribution_text": "Thought Catalog thoughtcatalog, CC0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-keep-a-scripture-journal-that-lasts__rhythm.jpg",
+        "target_heading": "how-to-keep-a-scripture-journal-that-lasts"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-read-the-gospels-in-order",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg/1920px-Br%C3%BCgge_%28B%29%2C_St.-Salvator-Kathedrale_--_2018_--_8559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Brügge (B), St. Salvator Kathedrale   2018   8559",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_St.-Salvator-Kathedrale_--_2018_--_8559.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-read-the-gospels-in-order__hero.jpg",
+        "target_heading": "how-to-read-the-gospels-in-order"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jean-Baptiste_Greuze_-_Reading_the_bible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Jean Baptiste Greuze   Reading the bible",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze_-_Reading_the_bible.jpg",
+        "attribution_text": "Jean-Baptiste Greuze, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__how-to-read-the-gospels-in-order__context.jpg",
+        "target_heading": "how-to-read-the-gospels-in-order"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/BRUC_Praying_Hands_Window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "BRUC Praying Hands Window",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:BRUC_Praying_Hands_Window.jpg",
+        "attribution_text": "Robert Adamski, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-read-the-gospels-in-order__practice.jpg",
+        "target_heading": "how-to-read-the-gospels-in-order"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg/1920px-Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Candle Prayer Area, Divine Mercy Shrine, Marilao, Bulacan, Aug 2026",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Candle_Prayer_Area,_Divine_Mercy_Shrine,_Marilao,_Bulacan,_Aug_2026.jpg",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__how-to-read-the-gospels-in-order__rhythm.jpg",
+        "target_heading": "how-to-read-the-gospels-in-order"
+      }
+    ]
+  },
+  {
+    "slug": "isaiah-40-and-waiting-without-quitting",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/A_journal_writing_book.jpg/1920px-A_journal_writing_book.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "A journal writing book",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:A_journal_writing_book.jpg",
+        "attribution_text": "David Schwarzenberg, CC0, via Wikimedia Commons",
+        "filename": "wellgems__isaiah-40-and-waiting-without-quitting__hero.jpg",
+        "target_heading": "isaiah-40-and-waiting-without-quitting"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Alsos forest path for pedestrians summer in Nicosia Republic of Cyprus",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__isaiah-40-and-waiting-without-quitting__context.jpg",
+        "target_heading": "isaiah-40-and-waiting-without-quitting"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gnarled_olive_tree_near_En_el-Kezbe.jpg/1920px-Gnarled_olive_tree_near_En_el-Kezbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Gnarled olive tree near En el Kezbe",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gnarled_olive_tree_near_En_el-Kezbe.jpg",
+        "attribution_text": "Davidbena, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__isaiah-40-and-waiting-without-quitting__practice.jpg",
+        "target_heading": "isaiah-40-and-waiting-without-quitting"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Innenansicht_--_2019_--_3022-6.jpg/1920px-D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Innenansicht_--_2019_--_3022-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Innenansicht   2019   3022 6",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Innenansicht_--_2019_--_3022-6.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__isaiah-40-and-waiting-without-quitting__rhythm.jpg",
+        "target_heading": "isaiah-40-and-waiting-without-quitting"
+      }
+    ]
+  },
+  {
+    "slug": "john-1-slowly-the-word-in-the-beginning",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gutenberg_Bible_Mainz_Copy.jpg/1920px-Gutenberg_Bible_Mainz_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Gutenberg Bible Mainz Copy",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_Mainz_Copy.jpg",
+        "attribution_text": "Antonio Zugaldia from Washington, D.C., United States, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__john-1-slowly-the-word-in-the-beginning__hero.jpg",
+        "target_heading": "john-1-slowly-the-word-in-the-beginning"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/New_American_Standard_Bible_Open_Bible_Edition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "New American Standard Bible Open Bible Edition",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:New_American_Standard_Bible_Open_Bible_Edition.jpg",
+        "attribution_text": "Jayzl Nebre-Villafania; Nasugbu batangas ( talk ), CC BY 3.0, via Wikimedia Commons",
+        "filename": "wellgems__john-1-slowly-the-word-in-the-beginning__context.jpg",
+        "target_heading": "john-1-slowly-the-word-in-the-beginning"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lecture_de_la_Bible_%28Greuze%2C_Louvre%29.jpg/1920px-Lecture_de_la_Bible_%28Greuze%2C_Louvre%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Lecture de la Bible (Greuze, Louvre)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Lecture_de_la_Bible_(Greuze,_Louvre).jpg",
+        "attribution_text": "Tangopaso, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__john-1-slowly-the-word-in-the-beginning__practice.jpg",
+        "target_heading": "john-1-slowly-the-word-in-the-beginning"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Istv%C3%A1n_Bencsik%2C_Betende_H%C3%A4nde.jpg/1920px-Istv%C3%A1n_Bencsik%2C_Betende_H%C3%A4nde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "István Bencsik, Betende Hände",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Istv%C3%A1n_Bencsik,_Betende_H%C3%A4nde.jpg",
+        "attribution_text": "Armin Pangerl, CC0, via Wikimedia Commons",
+        "filename": "wellgems__john-1-slowly-the-word-in-the-beginning__rhythm.jpg",
+        "target_heading": "john-1-slowly-the-word-in-the-beginning"
+      }
+    ]
+  },
+  {
+    "slug": "memorising-romans-8-in-pieces",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bible_Reading.jpg/1920px-Bible_Reading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Bible Reading",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bible_Reading.jpg",
+        "attribution_text": "Nibeza, CC0, via Wikimedia Commons",
+        "filename": "wellgems__memorising-romans-8-in-pieces__hero.jpg",
+        "target_heading": "memorising-romans-8-in-pieces"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hills_with_sunrise%2C_2.jpg/1920px-Hills_with_sunrise%2C_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Hills with sunrise, 2",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Hills_with_sunrise,_2.jpg",
+        "attribution_text": "AlinSingh, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__memorising-romans-8-in-pieces__context.jpg",
+        "target_heading": "memorising-romans-8-in-pieces"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dappled_light_on_Easy_Access_Path%2C_High_Beach%2C_Essex%2C_England_1.jpg/1920px-Dappled_light_on_Easy_Access_Path%2C_High_Beach%2C_Essex%2C_England_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Dappled light on Easy Access Path, High Beach, Essex, England 1",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Dappled_light_on_Easy_Access_Path,_High_Beach,_Essex,_England_1.jpg",
+        "attribution_text": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__memorising-romans-8-in-pieces__practice.jpg",
+        "target_heading": "memorising-romans-8-in-pieces"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Koroneiki-Olive-Tree-Sitia-Crete-Greece-1.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Crete-Greece-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Crete Greece 1",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Crete-Greece-1.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__memorising-romans-8-in-pieces__rhythm.jpg",
+        "target_heading": "memorising-romans-8-in-pieces"
+      }
+    ]
+  },
+  {
+    "slug": "night-prayer-with-scripture-a-simple-pattern",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg/1920px-Bacolod_Cathedral_Candle_Prayer_Area%2C_Negros_Occidental%2C_Sep_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Bacolod Cathedral Candle Prayer Area, Negros Occidental, Sep 2026",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Bacolod_Cathedral_Candle_Prayer_Area,_Negros_Occidental,_Sep_2026.jpg",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__night-prayer-with-scripture-a-simple-pattern__hero.jpg",
+        "target_heading": "night-prayer-with-scripture-a-simple-pattern"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Open_Bible_%281697633779%29.jpg/1920px-Open_Bible_%281697633779%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Open Bible (1697633779)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Open_Bible_(1697633779).jpg",
+        "attribution_text": "George Bannister from Woodville, MS, USA, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__night-prayer-with-scripture-a-simple-pattern__context.jpg",
+        "target_heading": "night-prayer-with-scripture-a-simple-pattern"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Reading_the_Bible%2C_from_Lacroix%2C_XVIIIme_Siecle._Wellcome_L0014891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Reading the Bible, from Lacroix, XVIIIme Siecle. Wellcome L0014891",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Reading_the_Bible,_from_Lacroix,_XVIIIme_Siecle._Wellcome_L0014891.jpg",
+        "attribution_text": "Wikimedia Commons contributor, CC BY 4.0, via Wikimedia Commons",
+        "filename": "wellgems__night-prayer-with-scripture-a-simple-pattern__practice.jpg",
+        "target_heading": "night-prayer-with-scripture-a-simple-pattern"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nun_with_hands_folded%2C_praying%2C_seated_LCCN2005679109.jpg/1920px-Nun_with_hands_folded%2C_praying%2C_seated_LCCN2005679109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Nun with hands folded, praying, seated LCCN2005679109",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Nun_with_hands_folded,_praying,_seated_LCCN2005679109.jpg",
+        "attribution_text": "F. Holland Day, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__night-prayer-with-scripture-a-simple-pattern__rhythm.jpg",
+        "target_heading": "night-prayer-with-scripture-a-simple-pattern"
+      }
+    ]
+  },
+  {
+    "slug": "praying-scripture-word-for-word",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Foggy_Watch_Hill_Cove_sunrise.jpg/1920px-Foggy_Watch_Hill_Cove_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Foggy Watch Hill Cove sunrise",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Foggy_Watch_Hill_Cove_sunrise.jpg",
+        "attribution_text": "Juliancolton, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__praying-scripture-word-for-word__hero.jpg",
+        "target_heading": "praying-scripture-word-for-word"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hills_with_sunrise.jpg/1920px-Hills_with_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Hills with sunrise",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Hills_with_sunrise.jpg",
+        "attribution_text": "AlinSingh, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__praying-scripture-word-for-word__context.jpg",
+        "target_heading": "praying-scripture-word-for-word"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Dappled_light_on_Easy_Access_Path%2C_High_Beach%2C_Essex%2C_England_2.jpg/1920px-Dappled_light_on_Easy_Access_Path%2C_High_Beach%2C_Essex%2C_England_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Dappled light on Easy Access Path, High Beach, Essex, England 2",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Dappled_light_on_Easy_Access_Path,_High_Beach,_Essex,_England_2.jpg",
+        "attribution_text": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__praying-scripture-word-for-word__practice.jpg",
+        "target_heading": "praying-scripture-word-for-word"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Koroneiki-Olive-Tree-Sitia-Crete-Greece-2.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Crete-Greece-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Crete Greece 2",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Crete-Greece-2.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__praying-scripture-word-for-word__rhythm.jpg",
+        "target_heading": "praying-scripture-word-for-word"
+      }
+    ]
+  },
+  {
+    "slug": "proverbs-in-31-days-a-chapter-a-day",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Alsos forest path for pedestrians in Nicosia Republic of Cyprus",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_in_Nicosia_Republic_of_Cyprus.jpg",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__proverbs-in-31-days-a-chapter-a-day__hero.jpg",
+        "target_heading": "proverbs-in-31-days-a-chapter-a-day"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Open_Bible_with_pen_%284543060842%29.jpg/1920px-Open_Bible_with_pen_%284543060842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Open Bible with pen (4543060842)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Open_Bible_with_pen_(4543060842).jpg",
+        "attribution_text": "Ryk Neethling from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__proverbs-in-31-days-a-chapter-a-day__context.jpg",
+        "target_heading": "proverbs-in-31-days-a-chapter-a-day"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Reading_the_Bible_LCCN2001703963.jpg/1920px-Reading_the_Bible_LCCN2001703963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Reading the Bible LCCN2001703963",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Reading_the_Bible_LCCN2001703963.jpg",
+        "attribution_text": "Popular Graphic Arts, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__proverbs-in-31-days-a-chapter-a-day__practice.jpg",
+        "target_heading": "proverbs-in-31-days-a-chapter-a-day"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Praying_Hands_%28203102687%29.jpeg/1920px-Praying_Hands_%28203102687%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Praying Hands (203102687)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Praying_Hands_(203102687).jpeg",
+        "attribution_text": "Ramkumar Radhakrishnan, CC0, via Wikimedia Commons",
+        "filename": "wellgems__proverbs-in-31-days-a-chapter-a-day__rhythm.jpg",
+        "target_heading": "proverbs-in-31-days-a-chapter-a-day"
+      }
+    ]
+  },
+  {
+    "slug": "psalm-23-line-by-line",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg/1920px-D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Altar_--_2019_--_3113-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Dülmen, Heilig Kreuz Kirche, Altar   2019   3113 7",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Altar_--_2019_--_3113-7.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-23-line-by-line__hero.jpg",
+        "target_heading": "psalm-23-line-by-line"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Karst_peaks_mist_and_colorful_clouds_at_sunrise_seen_from_Mount_Nam_Xay_in_Vang_Vieng_Laos.jpg/1920px-Karst_peaks_mist_and_colorful_clouds_at_sunrise_seen_from_Mount_Nam_Xay_in_Vang_Vieng_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Karst peaks mist and colorful clouds at sunrise seen from Mount Nam Xay in Vang Vieng Laos",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Karst_peaks_mist_and_colorful_clouds_at_sunrise_seen_from_Mount_Nam_Xay_in_Vang_Vieng_Laos.jpg",
+        "attribution_text": "Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-23-line-by-line__context.jpg",
+        "target_heading": "psalm-23-line-by-line"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Forest_Path_%283016052091%29.jpg/1920px-Forest_Path_%283016052091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Forest Path (3016052091)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Forest_Path_(3016052091).jpg",
+        "attribution_text": "Axel Kristinsson from Reykjavík, Iceland, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-23-line-by-line__practice.jpg",
+        "target_heading": "psalm-23-line-by-line"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Koroneiki-Olive-Tree-Sitia-Crete-Greece-3.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Crete-Greece-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Crete Greece 3",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Crete-Greece-3.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-23-line-by-line__rhythm.jpg",
+        "target_heading": "psalm-23-line-by-line"
+      }
+    ]
+  },
+  {
+    "slug": "psalm-91-at-night-reading-it-slowly-before-sleep",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg/1920px-Emerson%27s_study_%28showing_shelves_of_books%2C_fireplace_and_desk%29_LCCN96508062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Emerson's study (showing shelves of books, fireplace and desk) LCCN96508062",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Emerson%27s_study_(showing_shelves_of_books,_fireplace_and_desk)_LCCN96508062.jpg",
+        "attribution_text": "Miscellaneous Items in High Demand, PPOC, Library of Congress, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__psalm-91-at-night-reading-it-slowly-before-sleep__hero.jpg",
+        "target_heading": "psalm-91-at-night-reading-it-slowly-before-sleep"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Open_bible_isaiah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Open bible isaiah",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Open_bible_isaiah.jpg",
+        "attribution_text": "Ken Horn, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-91-at-night-reading-it-slowly-before-sleep__context.jpg",
+        "target_heading": "psalm-91-at-night-reading-it-slowly-before-sleep"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Woman_Reading_the_Bible_1.jpg/1920px-Woman_Reading_the_Bible_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Woman Reading the Bible 1",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Woman_Reading_the_Bible_1.jpg",
+        "attribution_text": "Tonny Mpagi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-91-at-night-reading-it-slowly-before-sleep__practice.jpg",
+        "target_heading": "psalm-91-at-night-reading-it-slowly-before-sleep"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Praying_Hands_%289108764215%29.jpg/1920px-Praying_Hands_%289108764215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Praying Hands (9108764215)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Praying_Hands_(9108764215).jpg",
+        "attribution_text": "Tony Alter from Newport News, USA, CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__psalm-91-at-night-reading-it-slowly-before-sleep__rhythm.jpg",
+        "target_heading": "psalm-91-at-night-reading-it-slowly-before-sleep"
+      }
+    ]
+  },
+  {
+    "slug": "reading-lament-psalms-when-prayers-feel-flat",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Journaling_over_coffee_%28Unsplash%29.jpg/1920px-Journaling_over_coffee_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Journaling over coffee (Unsplash)",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Journaling_over_coffee_(Unsplash).jpg",
+        "attribution_text": "Thought Catalog thoughtcatalog, CC0, via Wikimedia Commons",
+        "filename": "wellgems__reading-lament-psalms-when-prayers-feel-flat__hero.jpg",
+        "target_heading": "reading-lament-psalms-when-prayers-feel-flat"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Karst_peaks_with_sea_of_clouds_at_sunrise%2C_South_view_from_the_top_of_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg/1920px-Karst_peaks_with_sea_of_clouds_at_sunrise%2C_South_view_from_the_top_of_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Karst peaks with sea of clouds at sunrise, South view from the top of Mount Nam Xay, Vang Vieng, Laos",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Karst_peaks_with_sea_of_clouds_at_sunrise,_South_view_from_the_top_of_Mount_Nam_Xay,_Vang_Vieng,_Laos.jpg",
+        "attribution_text": "Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__reading-lament-psalms-when-prayers-feel-flat__context.jpg",
+        "target_heading": "reading-lament-psalms-when-prayers-feel-flat"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Forest_off_Devil%27s_Path_in_late_summer_afternoon_light%2C_Spruceton%2C_NY.jpg/1920px-Forest_off_Devil%27s_Path_in_late_summer_afternoon_light%2C_Spruceton%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Forest off Devil's Path in late summer afternoon light, Spruceton, NY",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Forest_off_Devil%27s_Path_in_late_summer_afternoon_light,_Spruceton,_NY.jpg",
+        "attribution_text": "Daniel Case, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__reading-lament-psalms-when-prayers-feel-flat__practice.jpg",
+        "target_heading": "reading-lament-psalms-when-prayers-feel-flat"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Koroneiki-Olive-Tree-Sitia-Crete-Greece-4.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Crete-Greece-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Crete Greece 4",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Crete-Greece-4.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__reading-lament-psalms-when-prayers-feel-flat__rhythm.jpg",
+        "target_heading": "reading-lament-psalms-when-prayers-feel-flat"
+      }
+    ]
+  },
+  {
+    "slug": "romans-for-beginners-the-argument-in-plain-words",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jean-Baptiste_Greuze_-_Reading_the_bible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Jean Baptiste Greuze   Reading the bible",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze_-_Reading_the_bible.jpg",
+        "attribution_text": "Jean-Baptiste Greuze, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__romans-for-beginners-the-argument-in-plain-words__hero.jpg",
+        "target_heading": "romans-for-beginners-the-argument-in-plain-words"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Woman_Reading_the_Bible_2.jpg/1920px-Woman_Reading_the_Bible_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Woman Reading the Bible 2",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Woman_Reading_the_Bible_2.jpg",
+        "attribution_text": "Tonny Mpagi, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__romans-for-beginners-the-argument-in-plain-words__context.jpg",
+        "target_heading": "romans-for-beginners-the-argument-in-plain-words"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rubens_Praying_Hands.jpg/1920px-Rubens_Praying_Hands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Rubens Praying Hands",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Rubens_Praying_Hands.jpg",
+        "attribution_text": "Peter Paul Rubens, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__romans-for-beginners-the-argument-in-plain-words__practice.jpg",
+        "target_heading": "romans-for-beginners-the-argument-in-plain-words"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Montserrat_-_prayer_candles.jpg/1920px-Montserrat_-_prayer_candles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Montserrat   prayer candles",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Montserrat_-_prayer_candles.jpg",
+        "attribution_text": "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__romans-for-beginners-the-argument-in-plain-words__rhythm.jpg",
+        "target_heading": "romans-for-beginners-the-argument-in-plain-words"
+      }
+    ]
+  },
+  {
+    "slug": "verses-for-courage-before-a-hard-conversation",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/BRUC_Praying_Hands_Window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "BRUC Praying Hands Window",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:BRUC_Praying_Hands_Window.jpg",
+        "attribution_text": "Robert Adamski, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-for-courage-before-a-hard-conversation__hero.jpg",
+        "target_heading": "verses-for-courage-before-a-hard-conversation"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kimono_Forest_at_night%2C_Arashiyama_Station%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg/1920px-Kimono_Forest_at_night%2C_Arashiyama_Station%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Kimono Forest at night, Arashiyama Station, Arashiyama, Kyoto, Japan",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Kimono_Forest_at_night,_Arashiyama_Station,_Arashiyama,_Kyoto,_Japan.jpg",
+        "attribution_text": "Yasumichi Morita (designer) Basile Morin (photographer), CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-for-courage-before-a-hard-conversation__context.jpg",
+        "target_heading": "verses-for-courage-before-a-hard-conversation"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Koroneiki-Olive-Tree-Sitia-Crete-Greece.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Crete-Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Crete Greece",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Crete-Greece.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-for-courage-before-a-hard-conversation__practice.jpg",
+        "target_heading": "verses-for-courage-before-a-hard-conversation"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Heiliggrabkapelle_--_2017_--_0015-21.jpg/1920px-Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Heiliggrabkapelle_--_2017_--_0015-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Heiligengrabe, Kloster Stift zum Heiligengrabe, Heiliggrabkapelle   2017   0015 21",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Heiligengrabe,_Kloster_Stift_zum_Heiligengrabe,_Heiliggrabkapelle_--_2017_--_0015-21.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-for-courage-before-a-hard-conversation__rhythm.jpg",
+        "target_heading": "verses-for-courage-before-a-hard-conversation"
+      }
+    ]
+  },
+  {
+    "slug": "verses-to-read-when-anxiety-spikes-at-2am",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg/1920px-Candle_Prayer_Area%2C_Divine_Mercy_Shrine%2C_Marilao%2C_Bulacan%2C_Aug_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Candle Prayer Area, Divine Mercy Shrine, Marilao, Bulacan, Aug 2026",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Candle_Prayer_Area,_Divine_Mercy_Shrine,_Marilao,_Bulacan,_Aug_2026.jpg",
+        "attribution_text": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-to-read-when-anxiety-spikes-at-2am__hero.jpg",
+        "target_heading": "verses-to-read-when-anxiety-spikes-at-2am"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg/1920px-Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Woman with praying hands in member uniform of Tzu Chi 2019 05 12",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Woman_with_praying_hands_in_member_uniform_of_Tzu_Chi_2019-05-12.jpg",
+        "attribution_text": "Mori / Office of the President (中華民國總統府), CC BY 2.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-to-read-when-anxiety-spikes-at-2am__context.jpg",
+        "target_heading": "verses-to-read-when-anxiety-spikes-at-2am"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Prayer_Candles.JPG/1920px-Prayer_Candles.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Prayer Candles",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Prayer_Candles.JPG",
+        "attribution_text": "Sankarshansen, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-to-read-when-anxiety-spikes-at-2am__practice.jpg",
+        "target_heading": "verses-to-read-when-anxiety-spikes-at-2am"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mountains_clouds_Mekong_and_dwellings_from_Mount_Phou_Si_at_sunrise_in_Luang_Prabang_Laos.jpg/1920px-Mountains_clouds_Mekong_and_dwellings_from_Mount_Phou_Si_at_sunrise_in_Luang_Prabang_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Mountains clouds Mekong and dwellings from Mount Phou Si at sunrise in Luang Prabang Laos",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Mountains_clouds_Mekong_and_dwellings_from_Mount_Phou_Si_at_sunrise_in_Luang_Prabang_Laos.jpg",
+        "attribution_text": "Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__verses-to-read-when-anxiety-spikes-at-2am__rhythm.jpg",
+        "target_heading": "verses-to-read-when-anxiety-spikes-at-2am"
+      }
+    ]
+  },
+  {
+    "slug": "what-be-still-actually-asks-of-you",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg/1920px-Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Alsos forest path for pedestrians summer in Nicosia Republic of Cyprus",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Alsos_forest_path_for_pedestrians_summer_in_Nicosia_Republic_of_Cyprus.jpg",
+        "attribution_text": "AlsosforestCyprus, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__what-be-still-actually-asks-of-you__hero.jpg",
+        "target_heading": "what-be-still-actually-asks-of-you"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Koroneiki-Olive-Tree-Sitia-Lasithi-Crete-Greece.jpg/1920px-Koroneiki-Olive-Tree-Sitia-Lasithi-Crete-Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Koroneiki Olive Tree Sitia Lasithi Crete Greece",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Koroneiki-Olive-Tree-Sitia-Lasithi-Crete-Greece.jpg",
+        "attribution_text": "Petro Stelte, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__what-be-still-actually-asks-of-you__context.jpg",
+        "target_heading": "what-be-still-actually-asks-of-you"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Heiliggrabkapelle_--_2017_--_7314-20_--_2.jpg/1920px-Heiligengrabe%2C_Kloster_Stift_zum_Heiligengrabe%2C_Heiliggrabkapelle_--_2017_--_7314-20_--_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Heiligengrabe, Kloster Stift zum Heiligengrabe, Heiliggrabkapelle   2017   7314 20   2",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Heiligengrabe,_Kloster_Stift_zum_Heiligengrabe,_Heiliggrabkapelle_--_2017_--_7314-20_--_2.jpg",
+        "attribution_text": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__what-be-still-actually-asks-of-you__practice.jpg",
+        "target_heading": "what-be-still-actually-asks-of-you"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Prayer_Candles_and_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Prayer Candles and Cross",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Prayer_Candles_and_Cross.jpg",
+        "attribution_text": "Lucy Toner, CC0, via Wikimedia Commons",
+        "filename": "wellgems__what-be-still-actually-asks-of-you__rhythm.jpg",
+        "target_heading": "what-be-still-actually-asks-of-you"
+      }
+    ]
+  },
+  {
+    "slug": "when-you-cant-sleep-read-these-psalms",
+    "app_slug": "wellgems",
+    "visual_assets": [
+      {
+        "slot_id": "hero",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gnarled_olive_tree_near_En_el-Kezbe.jpg/1920px-Gnarled_olive_tree_near_En_el-Kezbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "Gnarled olive tree near En el Kezbe",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Gnarled_olive_tree_near_En_el-Kezbe.jpg",
+        "attribution_text": "Davidbena, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__when-you-cant-sleep-read-these-psalms__hero.jpg",
+        "target_heading": "when-you-cant-sleep-read-these-psalms"
+      },
+      {
+        "slot_id": "context",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg/1920px-%28Toulouse%29_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux%2C_mus%C3%A9e_des_beaux-arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "(Toulouse) La Lecture de la bible   Théodule Ribot   Bordeaux, musée des beaux arts",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:(Toulouse)_La_Lecture_de_la_bible_-_Th%C3%A9odule_Ribot_-_Bordeaux,_mus%C3%A9e_des_beaux-arts.jpg",
+        "attribution_text": "Didier Descouens, Public domain, via Wikimedia Commons",
+        "filename": "wellgems__when-you-cant-sleep-read-these-psalms__context.jpg",
+        "target_heading": "when-you-cant-sleep-read-these-psalms"
+      },
+      {
+        "slot_id": "practice",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde%2C_1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt_text": "Albrecht Dürer   Betende Hände, 1508",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Betende_H%C3%A4nde,_1508.jpg",
+        "attribution_text": "Albrecht Dürer, CC BY-SA 4.0, via Wikimedia Commons",
+        "filename": "wellgems__when-you-cant-sleep-read-these-psalms__practice.jpg",
+        "target_heading": "when-you-cant-sleep-read-these-psalms"
+      },
+      {
+        "slot_id": "rhythm",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/7_brennende_Opferlichter.JPG/1920px-7_brennende_Opferlichter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt_text": "7 brennende Opferlichter",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:7_brennende_Opferlichter.JPG",
+        "attribution_text": "4028mdk09, CC BY-SA 3.0, via Wikimedia Commons",
+        "filename": "wellgems__when-you-cant-sleep-read-these-psalms__rhythm.jpg",
+        "target_heading": "when-you-cant-sleep-read-these-psalms"
       }
     ]
   }
